@@ -1,0 +1,619 @@
+/* =====================================================
+   EDUCATION SECTION
+===================================================== */
+
+.education-section {
+  position: relative;
+  width: 100%;
+  padding: 100px 7% 110px;
+  background: #0B0B0F;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+
+/* =====================================================
+   BACKGROUND GLOW
+===================================================== */
+
+.education-section::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  top: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(
+    circle,
+    rgba(167, 139, 250, 0.06) 0%,
+    rgba(124, 58, 237, 0.035) 35%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+
+/* =====================================================
+   SECTION HEADER
+===================================================== */
+
+.education-header {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto 70px;
+  text-align: center;
+}
+
+
+.education-label {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #A78BFA;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+
+.education-title {
+  margin: 0 0 18px;
+  color: #FFFFFF;
+  font-size: 52px;
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+
+.education-subtitle {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #A1A1AA;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   TIMELINE
+===================================================== */
+
+.education-timeline {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 10px 0 20px;
+}
+
+
+/* =====================================================
+   VERTICAL TIMELINE LINE
+===================================================== */
+
+.education-timeline::before {
+  content: "";
+  position: absolute;
+
+  /* Starts directly BELOW the 48px icon */
+  top: 48px;
+
+  bottom: 0;
+  left: 64px;
+  width: 1px;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(167, 139, 250, 0.18),
+    #A78BFA,
+    #7C3AED,
+    rgba(124, 58, 237, 0.15)
+  );
+}
+
+
+/* =====================================================
+   EDUCATION ITEM
+===================================================== */
+
+.education-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+
+.education-item:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =====================================================
+   TIMELINE ICON
+===================================================== */
+
+.education-icon {
+  position: relative;
+  z-index: 5;
+
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+
+  margin-left: 40px;
+  margin-right: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(167, 139, 250, 0.18),
+      rgba(124, 58, 237, 0.10)
+    );
+
+  border: 1px solid rgba(167, 139, 250, 0.55);
+
+  box-shadow:
+    0 0 0 8px rgba(167, 139, 250, 0.035),
+    0 0 25px rgba(167, 139, 250, 0.12);
+
+  color: #C4B5FD;
+  font-size: 18px;
+
+  transition: all 0.35s ease;
+}
+
+
+.education-item:hover .education-icon {
+  transform: scale(1.08);
+
+  border-color: rgba(167, 139, 250, 0.9);
+
+  color: #C4B5FD;
+
+  box-shadow:
+    0 0 0 8px rgba(124, 58, 237, 0.06),
+    0 0 35px rgba(124, 58, 237, 0.28);
+}
+
+
+/* =====================================================
+   EDUCATION CARD
+===================================================== */
+
+.education-card {
+  position: relative;
+  flex: 1;
+
+  padding: 30px 34px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(26, 26, 36, 0.96),
+      rgba(18, 18, 26, 0.98)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.07);
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 15px 45px rgba(0, 0, 0, 0.18);
+
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+
+.education-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(167, 139, 250, 0.45),
+    rgba(124, 58, 237, 0.45),
+    transparent
+  );
+
+  opacity: 0.7;
+}
+
+
+.education-card:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(167, 139, 250, 0.28);
+
+  box-shadow:
+    0 25px 55px rgba(0, 0, 0, 0.3),
+    0 0 35px rgba(124, 58, 237, 0.08);
+}
+
+
+/* =====================================================
+   STATUS BADGE
+===================================================== */
+
+.education-status {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 6px 12px;
+
+  margin-bottom: 18px;
+
+  border-radius: 999px;
+
+  background: rgba(167, 139, 250, 0.08);
+
+  border: 1px solid rgba(167, 139, 250, 0.22);
+
+  color: #C4B5FD;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 0.3px;
+}
+
+
+/* =====================================================
+   DEGREE
+===================================================== */
+
+.education-degree {
+  margin: 0 0 10px;
+
+  color: #FFFFFF;
+
+  font-size: 26px;
+  line-height: 1.3;
+
+  font-weight: 800;
+}
+
+
+/* =====================================================
+   COLLEGE
+===================================================== */
+
+.education-college {
+  margin: 0 0 8px;
+
+  color: #A78BFA;
+
+  font-size: 16px;
+  line-height: 1.5;
+
+  font-weight: 600;
+}
+
+
+/* =====================================================
+   YEAR
+===================================================== */
+
+.education-year {
+  margin-bottom: 22px;
+
+  color: #A1A1AA;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+
+/* =====================================================
+   DESCRIPTION
+===================================================== */
+
+.education-description {
+  max-width: 900px;
+
+  margin: 0;
+
+  color: #A1A1AA;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+
+/* =====================================================
+   CARD HOVER TEXT
+===================================================== */
+
+.education-item:hover .education-degree {
+  color: #FFFFFF;
+}
+
+
+.education-item:hover .education-college {
+  color: #C4B5FD;
+}
+
+
+.education-item:hover .education-description {
+  color: #A1A1AA;
+}
+
+
+/* =====================================================
+   RESPONSIVE - 1200px
+===================================================== */
+
+@media (max-width: 1200px) {
+
+  .education-section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .education-timeline {
+    max-width: 950px;
+  }
+
+  .education-degree {
+    font-size: 24px;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE - 992px
+===================================================== */
+
+@media (max-width: 992px) {
+
+  .education-section {
+    padding-top: 85px;
+    padding-bottom: 90px;
+  }
+
+  .education-header {
+    margin-bottom: 55px;
+  }
+
+  .education-title {
+    font-size: 46px;
+  }
+
+  .education-subtitle {
+    font-size: 16px;
+  }
+
+  .education-timeline::before {
+    /* Icon is still 48px */
+    top: 48px;
+    left: 54px;
+  }
+
+  .education-icon {
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  .education-card {
+    padding: 27px 30px;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE - 768px
+===================================================== */
+
+@media (max-width: 768px) {
+
+  .education-section {
+    padding: 75px 24px 80px;
+  }
+
+  .education-header {
+    margin-bottom: 45px;
+  }
+
+  .education-label {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+  }
+
+  .education-title {
+    font-size: 38px;
+  }
+
+  .education-subtitle {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .education-timeline::before {
+    /* Icon is 44px */
+    top: 44px;
+    left: 24px;
+  }
+
+  .education-item {
+    margin-bottom: 30px;
+  }
+
+  .education-icon {
+    flex: 0 0 44px;
+
+    width: 44px;
+    height: 44px;
+
+    margin-left: 2px;
+    margin-right: 20px;
+
+    font-size: 16px;
+  }
+
+  .education-card {
+    padding: 24px 22px;
+    border-radius: 16px;
+  }
+
+  .education-status {
+    margin-bottom: 15px;
+    font-size: 11px;
+  }
+
+  .education-degree {
+    font-size: 21px;
+  }
+
+  .education-college {
+    font-size: 14px;
+  }
+
+  .education-year {
+    font-size: 14px;
+    margin-bottom: 17px;
+  }
+
+  .education-description {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE - 576px
+===================================================== */
+
+@media (max-width: 576px) {
+
+  .education-section {
+    padding: 65px 16px 70px;
+  }
+
+  .education-title {
+    font-size: 34px;
+  }
+
+  .education-subtitle {
+    font-size: 14px;
+  }
+
+  .education-timeline::before {
+    /* Icon is 38px */
+    top: 38px;
+    left: 20px;
+  }
+
+  .education-icon {
+    flex: 0 0 38px;
+
+    width: 38px;
+    height: 38px;
+
+    margin-left: 1px;
+    margin-right: 14px;
+
+    font-size: 14px;
+
+    box-shadow:
+      0 0 0 6px rgba(167, 139, 250, 0.04),
+      0 0 20px rgba(167, 139, 250, 0.10);
+  }
+
+  .education-card {
+    padding: 21px 18px;
+    border-radius: 14px;
+  }
+
+  .education-degree {
+    font-size: 19px;
+    line-height: 1.35;
+  }
+
+  .education-college {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .education-year {
+    font-size: 13px;
+    margin-bottom: 15px;
+  }
+
+  .education-description {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE - 400px
+===================================================== */
+
+@media (max-width: 400px) {
+
+  .education-section {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .education-title {
+    font-size: 30px;
+  }
+
+  .education-timeline::before {
+    /* Icon is 34px */
+    top: 34px;
+    left: 17px;
+  }
+
+  .education-icon {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+
+    margin-right: 11px;
+
+    font-size: 12px;
+  }
+
+  .education-card {
+    padding: 18px 15px;
+  }
+
+  .education-degree {
+    font-size: 17px;
+  }
+
+  .education-description {
+    font-size: 12px;
+  }
+
+}

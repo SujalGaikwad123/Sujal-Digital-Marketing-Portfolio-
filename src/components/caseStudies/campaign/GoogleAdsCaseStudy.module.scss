@@ -1,0 +1,128 @@
+/* Container & Base Card Styling */
+.cardContainer {
+  background: rgba(18, 18, 26, 0.92) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 1.25rem !important;
+  color: #ffffff !important;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  transition: border-color 0.3s ease;
+}
+
+
+.cardContainer:hover {
+  border-color: rgba(167, 139, 250, 0.35) !important;
+}
+
+
+/* Ambient Lighting Effects */
+.ambientGlow {
+  position: absolute;
+  top: -6rem;
+  right: -6rem;
+  width: 18rem;
+  height: 18rem;
+  background: radial-gradient(
+    circle,
+    rgba(109, 93, 245, 0.15) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+
+/* Section Header Styling */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+
+.headerIconBox {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.625rem;
+  background: rgba(79, 140, 255, 0.12);
+  color: #a78bfa;
+  border: 1px solid rgba(79, 140, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.sectionTitle {
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+  color: #ffffff !important;
+  margin: 0 !important;
+}
+
+
+/* Sub-cards and Grid Items */
+.subCard {
+  background: rgba(11, 11, 15, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 0.875rem;
+  padding: 1rem;
+  transition: all 0.25s ease;
+}
+
+
+.subCard:hover {
+  background: rgba(26, 26, 36, 0.9);
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+
+/* Icon / Label Group */
+.iconLabelGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #a1a1aa;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-bottom: 0.375rem;
+}
+
+
+/* Value */
+.valueText {
+  color: #f4f4f5;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+
+/* Tag Badges */
+.tagBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(109, 93, 245, 0.12);
+  color: #c4b5fd;
+  border: 1px solid rgba(167, 139, 250, 0.22);
+  transition: all 0.2s ease;
+}
+
+
+.tagBadge:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(79, 140, 255, 0.2),
+    rgba(109, 93, 245, 0.2)
+  );
+  color: #ffffff;
+  border-color: rgba(167, 139, 250, 0.4);
+}

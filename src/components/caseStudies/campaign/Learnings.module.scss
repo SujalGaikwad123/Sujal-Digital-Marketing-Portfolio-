@@ -1,0 +1,329 @@
+/* =====================================================
+   Learnings Card
+===================================================== */
+
+.learningsCard {
+  position: relative;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(18, 18, 26, 0.96),
+      rgba(11, 11, 15, 0.98)
+    ) !important;
+
+  border: 1px solid rgba(79, 140, 255, 0.14) !important;
+
+  border-radius: 24px;
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  transition:
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.learningsCard:hover {
+  transform: translateY(-8px);
+
+  border-color: rgba(167, 139, 250, 0.35) !important;
+
+  box-shadow:
+    0 28px 65px rgba(79, 140, 255, 0.16),
+    0 0 40px rgba(109, 93, 245, 0.12);
+}
+
+
+/* =====================================================
+   Background Glow
+===================================================== */
+
+.glowTopRight {
+  position: absolute;
+
+  top: -7rem;
+  right: -7rem;
+
+  width: 22rem;
+  height: 22rem;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(79, 140, 255, 0.18),
+      rgba(109, 93, 245, 0.08),
+      transparent 72%
+    );
+
+  filter: blur(55px);
+
+  pointer-events: none;
+
+  transition:
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.learningsCard:hover .glowTopRight {
+  transform:
+    scale(1.1)
+    rotate(8deg);
+}
+
+
+/* =====================================================
+   Header
+===================================================== */
+
+.headerContainer {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 2rem;
+
+  padding-bottom: 1rem;
+
+  border-bottom:
+    1px solid rgba(79, 140, 255, 0.12);
+}
+
+.headerLeft {
+  display: flex;
+
+  align-items: center;
+
+  gap: 1rem;
+}
+
+
+/* =====================================================
+   Icon
+===================================================== */
+
+.iconBox {
+  width: 60px;
+
+  height: 60px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(79, 140, 255, 0.18),
+      rgba(109, 93, 245, 0.10)
+    );
+
+  border:
+    1px solid rgba(79, 140, 255, 0.22);
+
+  color: #A78BFA;
+
+  backdrop-filter: blur(12px);
+
+  transition:
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.iconBox:hover {
+  transform:
+    translateY(-4px)
+    rotate(-4deg);
+
+  border-color:
+    rgba(167, 139, 250, 0.42);
+
+  box-shadow:
+    0 18px 40px rgba(79, 140, 255, 0.18);
+}
+
+
+/* =====================================================
+   Title
+===================================================== */
+
+.learningsTitle {
+  font-size: 1.45rem !important;
+
+  font-weight: 800 !important;
+
+  letter-spacing: -0.03em !important;
+
+  color: #ffffff !important;
+
+  margin: 0 !important;
+}
+
+
+/* =====================================================
+   Count Badge
+===================================================== */
+
+.countBadge {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 0.45rem;
+
+  padding: 0.45rem 0.95rem;
+
+  border-radius: 999px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(79, 140, 255, 0.12),
+      rgba(109, 93, 245, 0.12)
+    );
+
+  border:
+    1px solid rgba(167, 139, 250, 0.25);
+
+  color: #C4B5FD;
+
+  font-size: 0.75rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.04em;
+
+  transition:
+    all 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.countBadge:hover {
+  transform: translateY(-2px);
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(79, 140, 255, 0.18),
+      rgba(109, 93, 245, 0.18)
+    );
+
+  border-color:
+    rgba(167, 139, 250, 0.38);
+}
+
+
+/* =====================================================
+   List
+===================================================== */
+
+.customList {
+  list-style: none !important;
+
+  padding: 0 !important;
+
+  margin: 0 !important;
+}
+
+.listItem {
+  list-style: none !important;
+
+  margin-bottom: 1rem;
+}
+
+
+/* =====================================================
+   Item
+===================================================== */
+
+.itemWrapper {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 1rem;
+
+  padding: 1rem 1.15rem;
+
+  border-radius: 18px;
+
+  background:
+    rgba(18, 18, 26, 0.75);
+
+  border:
+    1px solid rgba(79, 140, 255, 0.10);
+
+  transition:
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.itemWrapper:hover {
+  transform: translateX(8px);
+
+  background:
+    rgba(26, 26, 36, 0.95);
+
+  border-color:
+    rgba(167, 139, 250, 0.28);
+
+  box-shadow:
+    0 14px 35px rgba(79, 140, 255, 0.12);
+}
+
+
+/* =====================================================
+   Check Icon
+===================================================== */
+
+.checkIconBox {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  color: #A78BFA;
+
+  margin-top: 2px;
+
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.itemWrapper:hover .checkIconBox {
+  transform: scale(1.18);
+
+  color: #C4B5FD;
+}
+
+
+/* =====================================================
+   Text
+===================================================== */
+
+.itemText {
+  color: #D4D4D8;
+
+  font-size: 0.96rem;
+
+  line-height: 1.85;
+
+  font-weight: 400;
+}

@@ -1,0 +1,226 @@
+.heroCard {
+  background: linear-gradient(
+      145deg,
+      rgba(18, 18, 26, 0.92),
+      rgba(26, 26, 36, 0.95)
+    ) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(79, 140, 255, 0.14) !important;
+  color: #ffffff !important;
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  transition:
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heroCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(167, 139, 250, 0.35) !important;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.4),
+    0 10px 35px rgba(79, 140, 255, 0.18),
+    0 0 60px rgba(109, 93, 245, 0.12);
+}
+
+
+/* Background Glowing Circles */
+
+.glowTopRight {
+  position: absolute;
+  top: -8rem;
+  right: -8rem;
+  width: 20rem;
+  height: 20rem;
+  background: radial-gradient(
+    circle,
+    rgba(79, 140, 255, 0.16),
+    rgba(79, 140, 255, 0.05),
+    transparent 72%
+  );
+  border-radius: 9999px;
+  filter: blur(55px);
+  pointer-events: none;
+  opacity: 0.85;
+  transition:
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.glowBottomLeft {
+  position: absolute;
+  bottom: -8rem;
+  left: -8rem;
+  width: 20rem;
+  height: 20rem;
+  background: radial-gradient(
+    circle,
+    rgba(109, 93, 245, 0.16),
+    rgba(109, 93, 245, 0.05),
+    transparent 72%
+  );
+  border-radius: 9999px;
+  filter: blur(55px);
+  pointer-events: none;
+  opacity: 0.85;
+  transition:
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heroCard:hover .glowTopRight {
+  transform: translate(18px, -18px) scale(1.15);
+  opacity: 1;
+  background: radial-gradient(
+    circle,
+    rgba(79, 140, 255, 0.22),
+    rgba(79, 140, 255, 0.08),
+    transparent 72%
+  );
+}
+
+.heroCard:hover .glowBottomLeft {
+  transform: translate(-18px, 18px) scale(1.15);
+  opacity: 1;
+  background: radial-gradient(
+    circle,
+    rgba(109, 93, 245, 0.22),
+    rgba(109, 93, 245, 0.08),
+    transparent 72%
+  );
+}
+
+
+/* Top Badges Styling */
+
+.googleAdsBadge {
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  padding: 5px 14px !important;
+  box-shadow: 0 6px 18px rgba(79, 140, 255, 0.15);
+  transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heroCard:hover .googleAdsBadge {
+  transform: translateY(-2px);
+}
+
+.campaignTypeBadge {
+  background-color: rgba(109, 93, 245, 0.12) !important;
+  color: #A78BFA !important;
+  border: 1px solid rgba(167, 139, 250, 0.25) !important;
+  font-weight: 500 !important;
+  padding: 5px 14px !important;
+  transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heroCard:hover .campaignTypeBadge {
+  transform: translateY(-2px);
+}
+
+
+/* Typography */
+
+.heroTitle {
+  font-size: 2rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.03em !important;
+  color: #ffffff !important;
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #f4f4f5 35%,
+    #C4B5FD 70%,
+    #A78BFA 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition:
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heroCard:hover .heroTitle {
+  transform: translateY(-3px);
+}
+
+.heroSubtitle {
+  color: #A1A1AA !important;
+  font-size: 1.125rem !important;
+  line-height: 1.7 !important;
+  transition:
+    color 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.heroCard:hover .heroSubtitle {
+  color: #D4D4D8 !important;
+}
+
+
+/* Metrics Section */
+
+.metricsGroup {
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.metricBadge {
+  background: rgba(26, 26, 36, 0.82) !important;
+  color: #D4D4D8 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding: 8px 12px !important;
+  height: auto !important;
+
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.metricBadge:hover {
+  transform: translateY(-3px);
+  background: rgba(79, 140, 255, 0.14) !important;
+  border-color: rgba(167, 139, 250, 0.35) !important;
+  box-shadow: 0 8px 22px rgba(79, 140, 255, 0.16);
+}
+
+
+/* Icons */
+
+.iconMargin {
+  margin-right: 5px;
+}
+
+.targetIcon {
+  color: #F472B6;
+}
+
+.globeIcon {
+  color: #60A5FA;
+}
+
+.walletIcon {
+  color: #FBBF24;
+}
+
+.zapIcon {
+  color: #A78BFA;
+}
+
+
+/* Responsive */
+
+@media (min-width: 640px) {
+  .heroTitle {
+    font-size: 2.25rem !important;
+  }
+}

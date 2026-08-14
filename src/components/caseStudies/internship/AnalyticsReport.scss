@@ -1,0 +1,1280 @@
+/* ==========================================
+   Analytics Report
+========================================== */
+
+.analytics-report {
+  position: relative;
+  padding: 120px 0;
+  background: #0B0B0F;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+      radial-gradient(circle at top left,
+        rgba(167,139,250,.12),
+        transparent 45%),
+      radial-gradient(circle at bottom right,
+        rgba(96,165,250,.08),
+        transparent 45%);
+
+    pointer-events: none;
+  }
+
+  .container {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+/* ==========================================
+   Heading
+========================================== */
+
+.analytics-heading {
+
+  text-align: center;
+
+  max-width: 900px;
+
+  margin: 0 auto 70px;
+
+  .badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 10px 20px;
+
+    border-radius: 999px;
+
+    background: rgba(167,139,250,.12);
+
+    color: #C4B5FD;
+
+    border: 1px solid rgba(255,255,255,.08);
+
+    margin-bottom: 20px;
+
+    font-size: .82rem;
+
+    font-weight: 600;
+
+    letter-spacing: .12em;
+
+    text-transform: uppercase;
+
+  }
+
+  h2 {
+
+    color: white;
+
+    font-size: clamp(2.4rem,4vw,3.8rem);
+
+    font-weight: 800;
+
+    margin-bottom: 22px;
+
+  }
+
+  p {
+
+    color: rgba(255,255,255,.72);
+
+    line-height: 1.9;
+
+    font-size: 1.05rem;
+
+  }
+
+}
+
+/* ==========================================
+   Overview Cards
+========================================== */
+
+.analytics-overview{
+
+    margin-bottom:90px;
+
+}
+
+.overview-card{
+
+    position:relative;
+
+    height:100%;
+
+    padding:35px;
+
+    border-radius:26px;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,.05),
+            rgba(255,255,255,.02)
+        );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    overflow:hidden;
+
+    backdrop-filter:blur(20px);
+
+    transition:.4s ease;
+
+    &:hover{
+
+        transform:translateY(-8px);
+
+        border-color:rgba(167,139,250,.30);
+
+        box-shadow:
+            0 22px 55px rgba(124,58,237,.18);
+
+    }
+
+}
+
+.overview-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:25px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            rgba(95,114,255,.18),
+            rgba(96,165,250,.12)
+        );
+
+    svg{
+
+        width:34px;
+
+        height:34px;
+
+        color:#A78BFA;
+
+    }
+
+}
+
+.overview-card h3{
+
+    color:white;
+
+    font-size:2.2rem;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.overview-card span{
+
+    color:rgba(255,255,255,.65);
+
+    display:block;
+
+    margin-bottom:25px;
+
+}
+
+.overview-growth{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:8px 16px;
+
+    border-radius:40px;
+
+    background:rgba(96,165,250,.12);
+
+    color:#60A5FA;
+
+    font-weight:600;
+
+    svg{
+
+        width:16px;
+
+        height:16px;
+
+    }
+
+}
+
+/* ==========================================
+   Analytics Section
+========================================== */
+
+.analytics-section{
+
+    margin-bottom:100px;
+
+}
+
+.section-header{
+
+    margin-bottom:45px;
+
+    h3{
+
+        display:flex;
+
+        align-items:center;
+
+        gap:14px;
+
+        color:white;
+
+        font-size:2rem;
+
+        font-weight:700;
+
+        margin-bottom:15px;
+
+        svg{
+
+            color:#A78BFA;
+
+        }
+
+    }
+
+    p{
+
+        color:rgba(255,255,255,.70);
+
+        line-height:1.8;
+
+        max-width:720px;
+
+    }
+
+}
+
+/* ==========================================
+   Traffic Sources
+========================================== */
+
+.traffic-card{
+
+    height:100%;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.07);
+
+    transition:.35s;
+
+    &:hover{
+
+        transform:translateY(-8px);
+
+        border-color:rgba(167,139,250,.28);
+
+    }
+
+}
+
+.traffic-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    h4{
+
+        color:white;
+
+        margin:0;
+
+    }
+
+}
+
+.traffic-value{
+
+    font-size:2.2rem;
+
+    color:white;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+}
+
+.traffic-card small{
+
+    color:rgba(255,255,255,.6);
+
+}
+
+.traffic-progress{
+
+    margin-top:25px;
+
+    height:10px;
+
+    background:rgba(255,255,255,.05);
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #2563EB,
+            #7C3AED
+        );
+
+}
+
+/* ==========================================
+   Device Cards
+========================================== */
+
+.device-card{
+
+    text-align:center;
+
+    padding:35px;
+
+    height:100%;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.07);
+
+    transition:.35s;
+
+    &:hover{
+
+        transform:translateY(-8px);
+
+        border-color:rgba(167,139,250,.25);
+
+    }
+
+    h4{
+
+        color:white;
+
+        margin-bottom:20px;
+
+    }
+
+    h2{
+
+        color:#A78BFA;
+
+        font-size:2.5rem;
+
+        font-weight:700;
+
+        margin-bottom:12px;
+
+    }
+
+    span{
+
+        color:rgba(255,255,255,.65);
+
+    }
+
+}
+
+/* ==========================================
+   Audience Cards
+========================================== */
+
+.audience-card{
+
+    height:100%;
+
+    padding:35px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,.04),
+            rgba(255,255,255,.02)
+        );
+
+    border:1px solid rgba(255,255,255,.07);
+
+    transition:.35s;
+
+    &:hover{
+
+        transform:translateY(-8px);
+
+        border-color:rgba(167,139,250,.28);
+
+    }
+
+    h2{
+
+        color:#ffffff;
+
+        font-size:2.4rem;
+
+        margin-bottom:12px;
+
+        font-weight:700;
+
+    }
+
+    span{
+
+        color:rgba(255,255,255,.68);
+
+        line-height:1.7;
+
+    }
+
+}
+/* ==========================================
+   Conversion Funnel
+========================================== */
+
+.conversion-funnel {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.funnel-card {
+  position: relative;
+
+  padding: 35px 28px;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255,255,255,.05),
+      rgba(255,255,255,.02)
+    );
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  transition: .35s ease;
+
+  &:hover {
+    transform: translateY(-8px);
+
+    border-color: rgba(167,139,250,.28);
+
+    box-shadow:
+      0 22px 55px rgba(124,58,237,.18);
+  }
+
+  span {
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    padding: 7px 15px;
+
+    border-radius: 30px;
+
+    background: rgba(167,139,250,.12);
+
+    color: #A78BFA;
+
+    font-size: .78rem;
+
+    font-weight: 600;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
+  }
+
+  h3 {
+    color: white;
+
+    font-size: 1.2rem;
+
+    margin-bottom: 18px;
+  }
+
+  h2 {
+    color: #ffffff;
+
+    font-size: 2.3rem;
+
+    font-weight: 700;
+
+    margin-bottom: 14px;
+  }
+
+  small {
+    color: rgba(255,255,255,.65);
+
+    line-height: 1.7;
+  }
+}
+
+/* ==========================================
+   Performance Table
+========================================== */
+
+.performance-table {
+
+  overflow-x: auto;
+
+  border-radius: 22px;
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  background: rgba(255,255,255,.03);
+
+  table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+  }
+
+  thead {
+
+    background: rgba(167,139,250,.08);
+
+  }
+
+  th {
+
+    color: white;
+
+    font-weight: 700;
+
+    padding: 22px;
+
+    text-align: left;
+
+    border-bottom: 1px solid rgba(255,255,255,.08);
+
+  }
+
+  td {
+
+    color: rgba(255,255,255,.75);
+
+    padding: 22px;
+
+    border-bottom: 1px solid rgba(255,255,255,.05);
+
+  }
+
+  tbody tr {
+
+    transition: .3s;
+
+    &:hover {
+
+      background: rgba(255,255,255,.03);
+
+    }
+
+  }
+
+  tbody tr:last-child td {
+
+    border-bottom: none;
+
+  }
+
+  .badge {
+
+    padding: 8px 16px;
+
+    border-radius: 40px;
+
+    font-weight: 600;
+
+  }
+
+}
+
+/* ==========================================
+   Landing Pages
+========================================== */
+
+.page-card {
+
+  height: 100%;
+
+  padding: 30px;
+
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255,255,255,.05),
+      rgba(255,255,255,.02)
+    );
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  transition: .35s;
+
+  &:hover {
+
+    transform: translateY(-8px);
+
+    border-color: rgba(167,139,250,.28);
+
+  }
+
+  h4 {
+
+    color: white;
+
+    margin-bottom: 25px;
+
+    font-weight: 700;
+
+    line-height: 1.5;
+
+  }
+
+}
+
+.page-stat {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid rgba(255,255,255,.06);
+
+  &:last-child {
+
+    border-bottom: none;
+
+  }
+
+  strong {
+
+    color: #A78BFA;
+
+    font-size: 1.2rem;
+
+  }
+
+  span {
+
+    color: rgba(255,255,255,.62);
+
+  }
+
+}
+
+/* ==========================================
+   Recommendations
+========================================== */
+
+.recommendation-list {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+
+}
+
+.recommendation-item {
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 22px;
+
+  padding: 28px;
+
+  border-radius: 22px;
+
+  background: rgba(255,255,255,.03);
+
+  border: 1px solid rgba(255,255,255,.08);
+
+  transition: .35s;
+
+  &:hover {
+
+    transform: translateX(8px);
+
+    border-color: rgba(167,139,250,.28);
+
+  }
+
+  p {
+
+    color: rgba(255,255,255,.74);
+
+    line-height: 1.8;
+
+    margin: 0;
+
+    flex: 1;
+
+  }
+
+}
+
+.recommendation-number {
+
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 1.2rem;
+
+  font-weight: 700;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563EB,
+      #7C3AED
+    );
+
+}
+
+/* ==========================================
+   Download Section
+========================================== */
+
+.download-section {
+
+  margin-top: 90px;
+
+  text-align: center;
+
+}
+
+.download-btn {
+
+  min-width: 320px;
+
+  height: 60px;
+
+  border: none;
+
+  border-radius: 50px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563EB,
+      #7C3AED
+    );
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  transition: .35s ease;
+
+  &:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+      0 20px 45px rgba(124,58,237,.35);
+
+  }
+
+  svg {
+
+    width: 20px;
+
+    height: 20px;
+
+  }
+
+}
+/* ==========================================
+   Custom Scrollbar
+========================================== */
+
+.performance-table::-webkit-scrollbar {
+  height: 8px;
+}
+
+.performance-table::-webkit-scrollbar-track {
+  background: rgba(255,255,255,.03);
+}
+
+.performance-table::-webkit-scrollbar-thumb {
+  background: rgba(167,139,250,.45);
+  border-radius: 100px;
+}
+
+.performance-table::-webkit-scrollbar-thumb:hover {
+  background: rgba(167,139,250,.75);
+}
+
+/* ==========================================
+   Smooth Hover Effects
+========================================== */
+
+.overview-card,
+.traffic-card,
+.device-card,
+.audience-card,
+.funnel-card,
+.page-card,
+.recommendation-item {
+
+  will-change: transform;
+
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease,
+    background .35s ease;
+
+}
+
+/* ==========================================
+   Glass Shine Effect
+========================================== */
+
+.overview-card,
+.traffic-card,
+.device-card,
+.audience-card,
+.funnel-card,
+.page-card {
+
+  position: relative;
+
+  overflow: hidden;
+
+  &::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: -120%;
+
+    width: 60%;
+
+    height: 100%;
+
+    background:
+
+      linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.08),
+
+        transparent
+
+      );
+
+    transform: skewX(-25deg);
+
+    transition: .9s;
+
+  }
+
+  &:hover::before {
+
+    left: 150%;
+
+  }
+
+}
+
+/* ==========================================
+   Badge Styling
+========================================== */
+
+.analytics-report {
+
+  .badge {
+
+    font-weight: 600;
+
+    letter-spacing: .03em;
+
+    border-radius: 999px;
+
+    padding: 8px 16px;
+
+  }
+
+}
+
+/* ==========================================
+   Table Responsive
+========================================== */
+
+.performance-table {
+
+  table {
+
+    min-width: 700px;
+
+  }
+
+}
+
+/* ==========================================
+   Responsive 1200px
+========================================== */
+
+@media (max-width:1200px){
+
+  .conversion-funnel{
+
+    grid-template-columns:repeat(2,1fr);
+
+  }
+
+}
+
+/* ==========================================
+   Responsive 992px
+========================================== */
+
+@media (max-width:992px){
+
+  .analytics-report{
+
+    padding:90px 0;
+
+  }
+
+  .analytics-heading{
+
+    margin-bottom:55px;
+
+  }
+
+  .analytics-section{
+
+    margin-bottom:80px;
+
+  }
+
+  .section-header h3{
+
+    font-size:1.7rem;
+
+  }
+
+}
+
+/* ==========================================
+   Responsive 768px
+========================================== */
+
+@media (max-width:768px){
+
+  .conversion-funnel{
+
+    grid-template-columns:1fr;
+
+  }
+
+  .download-btn{
+
+    width:100%;
+
+    min-width:unset;
+
+  }
+
+  .recommendation-item{
+
+    flex-direction:column;
+
+    gap:18px;
+
+  }
+
+  .recommendation-number{
+
+    width:48px;
+
+    height:48px;
+
+    font-size:1rem;
+
+  }
+
+  .page-card{
+
+    padding:24px;
+
+  }
+
+  .overview-card{
+
+    padding:28px;
+
+  }
+
+  .traffic-card{
+
+    padding:26px;
+
+  }
+
+  .device-card{
+
+    padding:28px;
+
+  }
+
+  .audience-card{
+
+    padding:28px;
+
+  }
+
+}
+
+/* ==========================================
+   Responsive 576px
+========================================== */
+
+@media (max-width:576px){
+
+  .analytics-report{
+
+    padding:70px 0;
+
+  }
+
+  .analytics-heading{
+
+    h2{
+
+      font-size:2rem;
+
+    }
+
+  }
+
+  .section-header{
+
+    h3{
+
+      font-size:1.45rem;
+
+      svg{
+
+        width:22px;
+
+        height:22px;
+
+      }
+
+    }
+
+  }
+
+  .overview-card{
+
+    h3{
+
+      font-size:1.9rem;
+
+    }
+
+  }
+
+  .traffic-value{
+
+    font-size:1.9rem;
+
+  }
+
+  .device-card{
+
+    h2{
+
+      font-size:2rem;
+
+    }
+
+  }
+
+  .audience-card{
+
+    h2{
+
+      font-size:2rem;
+
+    }
+
+  }
+
+  .funnel-card{
+
+    h2{
+
+      font-size:1.9rem;
+
+    }
+
+  }
+
+  .download-btn{
+
+    height:56px;
+
+    font-size:.95rem;
+
+  }
+
+}
+
+/* ==========================================
+   Animation Polish
+========================================== */
+
+@keyframes floatCard{
+
+  0%{
+
+    transform:translateY(0);
+
+  }
+
+  50%{
+
+    transform:translateY(-4px);
+
+  }
+
+  100%{
+
+    transform:translateY(0);
+
+  }
+
+}
+
+.overview-card:nth-child(odd){
+
+  animation:floatCard 6s ease-in-out infinite;
+
+}
+
+.overview-card:nth-child(even){
+
+  animation:floatCard 7s ease-in-out infinite;
+
+}
+
+/* ==========================================
+   Focus States
+========================================== */
+
+.download-btn:focus,
+.btn:focus{
+
+  outline:none;
+
+  box-shadow:
+    0 0 0 4px rgba(167,139,250,.25);
+
+}

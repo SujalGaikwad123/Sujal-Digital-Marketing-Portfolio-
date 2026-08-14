@@ -1,0 +1,1800 @@
+/* ============================================================
+   AI VIDEOS SECTION
+   ============================================================ */
+
+.ai-videos-section {
+  position: relative;
+  width: 100%;
+
+  /*
+    Reduced top spacing so the AI Videos section
+    sits closer to the portfolio tabs.
+  */
+  padding: 8px 0 70px;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 12% 15%,
+      rgba(167, 139, 250, 0.07),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 88% 55%,
+      rgba(79, 140, 255, 0.05),
+      transparent 34%
+    );
+}
+
+
+/* ============================================================
+   BACKGROUND GLOWS
+   ============================================================ */
+
+.ai-videos-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(100px);
+
+  opacity: 0.45;
+}
+
+
+.ai-videos-glow-one {
+  width: 320px;
+  height: 320px;
+
+  top: 70px;
+  left: -180px;
+
+  background: rgba(167, 139, 250, 0.11);
+}
+
+
+.ai-videos-glow-two {
+  width: 300px;
+  height: 300px;
+
+  right: -180px;
+  bottom: 120px;
+
+  background: rgba(79, 140, 255, 0.09);
+}
+
+
+/* ============================================================
+   MAIN CONTAINER
+   ============================================================ */
+
+.ai-videos-container {
+  position: relative;
+
+  z-index: 2;
+
+  width: min(100%, 1500px);
+
+  margin: 0 auto;
+
+  padding: 0 24px;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.ai-videos-header {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(500px, 1fr);
+
+  align-items: center;
+
+  gap: 36px;
+
+  padding: 20px 0 24px;
+}
+
+
+.ai-videos-header-content {
+  max-width: 700px;
+}
+
+
+/* ============================================================
+   BADGE
+   ============================================================ */
+
+.ai-videos-badge {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  margin-bottom: 14px;
+
+  padding: 8px 14px;
+
+  border: 1px solid rgba(167, 139, 250, 0.35);
+
+  border-radius: 10px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(167, 139, 250, 0.16),
+      rgba(79, 140, 255, 0.08)
+    );
+
+  box-shadow:
+    0 0 25px rgba(167, 139, 250, 0.08);
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.04em;
+
+  text-transform: uppercase;
+}
+
+
+.ai-videos-badge svg {
+  color: #C4B5FD;
+}
+
+
+/* ============================================================
+   MAIN TITLE
+   ============================================================ */
+
+.ai-videos-header h2 {
+  margin: 0 0 12px;
+
+  color: #ffffff;
+
+  font-size: clamp(36px, 4vw, 52px);
+
+  font-weight: 800;
+
+  line-height: 1.08;
+
+  letter-spacing: -0.035em;
+}
+
+
+.ai-videos-header h2 span {
+  background:
+    linear-gradient(
+      90deg,
+      #A78BFA,
+      #A78BFA,
+      #6D5DF5
+    );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+
+.ai-videos-header-content > p {
+  max-width: 680px;
+
+  margin: 0;
+
+  color: #A1A1AA;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* ============================================================
+   FEATURE HIGHLIGHTS
+   ============================================================ */
+
+.ai-videos-features {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(220px, 1fr));
+
+  gap: 12px;
+
+  width: 100%;
+
+  max-width: 650px;
+
+  margin-left: auto;
+}
+
+
+.ai-video-feature {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  min-height: 72px;
+
+  padding: 12px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.07);
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(26, 26, 36, 0.9),
+      rgba(11, 11, 15, 0.94)
+    );
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.025);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease;
+}
+
+
+.ai-video-feature:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(167, 139, 250, 0.3);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(26, 26, 36, 0.96),
+      rgba(18, 18, 26, 0.96)
+    );
+}
+
+
+/* ============================================================
+   FEATURE ICON
+   ============================================================ */
+
+.ai-video-feature-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 42px;
+  height: 42px;
+
+  border-radius: 10px;
+
+  color: #C4B5FD;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(167, 139, 250, 0.22),
+      rgba(109, 93, 245, 0.08)
+    );
+
+  border: 1px solid rgba(167, 139, 250, 0.2);
+}
+
+
+.ai-video-feature strong {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: #F4F4F5;
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+
+.ai-video-feature span {
+  display: block;
+
+  color: #A1A1AA;
+
+  font-size: 11px;
+
+  line-height: 1.4;
+}
+
+
+/* ============================================================
+   DIVIDER
+   ============================================================ */
+
+.ai-videos-divider {
+  width: 100%;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.02),
+      rgba(167, 139, 250, 0.22),
+      rgba(255, 255, 255, 0.02)
+    );
+}
+
+
+/* ============================================================
+   VIDEO TOOLBAR
+   ============================================================ */
+
+.ai-videos-toolbar {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 18px 0 16px;
+}
+
+
+.ai-videos-filter {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 10px 17px;
+
+  border: 1px solid rgba(167, 139, 250, 0.45);
+
+  border-radius: 9px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(167, 139, 250, 0.13),
+      rgba(79, 140, 255, 0.07)
+    );
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+
+.ai-videos-filter-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #C4B5FD;
+}
+
+
+.ai-videos-count {
+  display: flex;
+
+  align-items: baseline;
+
+  gap: 6px;
+
+  color: #D4D4D8;
+}
+
+
+.ai-videos-count span {
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 700;
+}
+
+
+.ai-videos-count small {
+  color: #71717A;
+
+  font-size: 12px;
+}
+
+
+/* ============================================================
+   VIDEO GRID
+   ============================================================ */
+
+.ai-videos-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(5, minmax(0, 1fr));
+
+  gap: 16px;
+
+  width: 100%;
+}
+
+
+/* ============================================================
+   VIDEO CARD
+   ============================================================ */
+
+.ai-video-card {
+  position: relative;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(148, 163, 184, 0.15);
+
+  border-radius: 15px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(26, 26, 36, 0.98),
+      rgba(11, 11, 15, 0.99)
+    );
+
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.18);
+
+  cursor: pointer;
+
+  outline: none;
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+
+.ai-video-card:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(167, 139, 250, 0.38);
+
+  box-shadow:
+    0 25px 55px rgba(0, 0, 0, 0.3),
+    0 0 35px rgba(167, 139, 250, 0.08);
+}
+
+
+.ai-video-card:focus-visible {
+  border-color: rgba(167, 139, 250, 0.7);
+
+  box-shadow:
+    0 0 0 3px rgba(167, 139, 250, 0.15),
+    0 25px 55px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ============================================================
+   VIDEO MEDIA
+   ============================================================ */
+
+.ai-video-media {
+  position: relative;
+
+  width: 100%;
+
+  aspect-ratio: 9 / 13;
+
+  overflow: hidden;
+
+  cursor: pointer;
+
+  background:
+    linear-gradient(
+      145deg,
+      #12121A,
+      #0B0B0F
+    );
+}
+
+
+.ai-video-player {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  background: #0B0B0F;
+
+  transition:
+    transform 0.6s ease;
+}
+
+
+.ai-video-card:hover .ai-video-player {
+  transform: scale(1.035);
+}
+
+
+/* ============================================================
+   VIDEO OVERLAY
+   ============================================================ */
+
+.ai-video-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  z-index: 2;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(11, 11, 15, 0.08) 0%,
+      transparent 35%,
+      rgba(11, 11, 15, 0.15) 62%,
+      rgba(11, 11, 15, 0.78) 100%
+    );
+
+  pointer-events: none;
+}
+
+
+/* ============================================================
+   CATEGORY
+   ============================================================ */
+
+.ai-video-category {
+  position: absolute;
+
+  z-index: 5;
+
+  top: 12px;
+  left: 12px;
+
+  max-width: calc(100% - 24px);
+
+  padding: 5px 9px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 6px;
+
+  color: #F4F4F5;
+
+  background: rgba(11, 11, 15, 0.68);
+
+  backdrop-filter: blur(8px);
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+/* ============================================================
+   PLAY BUTTON
+   ============================================================ */
+
+.ai-video-play {
+  position: absolute;
+
+  z-index: 6;
+
+  top: 50%;
+  left: 50%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 56px;
+  height: 56px;
+
+  padding: 0;
+
+  transform:
+    translate(-50%, -50%);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  border-radius: 50%;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(167, 139, 250, 0.95),
+      rgba(109, 93, 245, 0.9)
+    );
+
+  box-shadow:
+    0 0 30px rgba(167, 139, 250, 0.35);
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+.ai-video-play:hover {
+  transform:
+    translate(-50%, -50%)
+    scale(1.1);
+
+  box-shadow:
+    0 0 42px rgba(167, 139, 250, 0.55);
+}
+
+
+/* ============================================================
+   WATCH VIDEO LABEL
+   ============================================================ */
+
+.ai-video-watch-label {
+  position: absolute;
+
+  z-index: 6;
+
+  right: 11px;
+  bottom: 11px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 6px 8px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 7px;
+
+  color: #ffffff;
+
+  background: rgba(11, 11, 15, 0.68);
+
+  backdrop-filter: blur(8px);
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  opacity: 0.9;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+.ai-video-card:hover .ai-video-watch-label {
+  background: rgba(167, 139, 250, 0.55);
+
+  transform: translateY(-2px);
+}
+
+
+/* ============================================================
+   VIDEO CONTENT
+   ============================================================ */
+
+.ai-video-content {
+  padding: 16px 15px 17px;
+}
+
+
+.ai-video-title-row {
+  display: flex;
+
+  align-items: flex-start;
+
+  min-height: 40px;
+
+  margin-bottom: 8px;
+}
+
+
+.ai-video-title-row h3 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  font-weight: 750;
+
+  line-height: 1.35;
+}
+
+
+.ai-video-description {
+  display: -webkit-box;
+
+  min-height: 54px;
+
+  margin: 0 0 14px;
+
+  overflow: hidden;
+
+  color: #A1A1AA;
+
+  font-size: 12px;
+
+  line-height: 1.55;
+
+  -webkit-line-clamp: 3;
+
+  -webkit-box-orient: vertical;
+}
+
+
+/* ============================================================
+   TOOLS
+   ============================================================ */
+
+.ai-video-tools {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 6px;
+}
+
+
+.ai-video-tool {
+  padding: 5px 7px;
+
+  border: 1px solid rgba(255, 255, 255, 0.07);
+
+  border-radius: 5px;
+
+  color: #D4D4D8;
+
+  background: rgba(255, 255, 255, 0.045);
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  line-height: 1.2;
+}
+
+
+/* ============================================================
+   BOTTOM CTA
+   ============================================================ */
+
+.ai-videos-bottom {
+  display: flex;
+
+  align-items: center;
+
+  gap: 18px;
+
+  margin-top: 32px;
+
+  padding: 21px 24px;
+
+  border: 1px solid rgba(167, 139, 250, 0.32);
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      105deg,
+      rgba(167, 139, 250, 0.08),
+      rgba(79, 140, 255, 0.035),
+      rgba(167, 139, 250, 0.07)
+    );
+}
+
+
+.ai-videos-bottom-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 50px;
+  height: 50px;
+
+  border: 1px solid rgba(167, 139, 250, 0.3);
+
+  border-radius: 50%;
+
+  color: #C4B5FD;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(167, 139, 250, 0.28),
+      rgba(167, 139, 250, 0.06)
+    );
+
+  box-shadow:
+    0 0 25px rgba(167, 139, 250, 0.1);
+}
+
+
+.ai-videos-bottom-content {
+  flex: 1;
+}
+
+
+.ai-videos-bottom-content h3 {
+  margin: 0 0 4px;
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  font-weight: 750;
+}
+
+
+.ai-videos-bottom-content p {
+  margin: 0;
+
+  color: #A1A1AA;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+
+
+.ai-videos-bottom-arrow {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  border-radius: 9px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #4F8CFF,
+      #6D5DF5
+    );
+
+  box-shadow:
+    0 8px 22px rgba(109, 93, 245, 0.22);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+.ai-videos-bottom:hover .ai-videos-bottom-arrow {
+  transform: translateX(5px);
+
+  box-shadow:
+    0 10px 28px rgba(167, 139, 250, 0.35);
+}
+
+
+/* ============================================================
+   ============================================================
+   VIDEO MODAL
+   ============================================================
+   ============================================================ */
+
+.ai-video-modal {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 99999;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(32, 24, 65, 0.24),
+      rgba(0, 0, 0, 0.92) 55%,
+      rgba(0, 0, 0, 0.97) 100%
+    );
+
+  backdrop-filter: blur(14px);
+
+  animation:
+    aiModalFadeIn 0.25s ease forwards;
+}
+
+
+/* ============================================================
+   MODAL CLOSE
+   ============================================================ */
+
+.ai-video-modal-close {
+  position: fixed;
+
+  z-index: 100001;
+
+  top: 22px;
+  right: 25px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+
+  padding: 0;
+
+  border: 1px solid rgba(255, 255, 255, 0.16);
+
+  border-radius: 50%;
+
+  color: #ffffff;
+
+  background:
+    rgba(18, 18, 26, 0.8);
+
+  backdrop-filter: blur(10px);
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.35);
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+
+.ai-video-modal-close:hover {
+  transform: rotate(90deg) scale(1.06);
+
+  border-color: rgba(167, 139, 250, 0.55);
+
+  background:
+    rgba(167, 139, 250, 0.5);
+}
+
+
+/* ============================================================
+   MODAL CONTENT
+   ============================================================ */
+
+.ai-video-modal-content {
+  position: relative;
+
+  z-index: 100000;
+
+  display: flex;
+
+  flex-direction: column;
+
+  width: min(92vw, 900px);
+
+  max-height: 94vh;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(167, 139, 250, 0.3);
+
+  border-radius: 18px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #12121A,
+      #0B0B0F
+    );
+
+  box-shadow:
+    0 40px 100px rgba(0, 0, 0, 0.75),
+    0 0 80px rgba(167, 139, 250, 0.13);
+
+  animation:
+    aiModalScaleIn 0.28s ease forwards;
+}
+
+
+/* ============================================================
+   MODAL VIDEO WRAPPER
+   ============================================================ */
+
+.ai-video-modal-player-wrapper {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+
+  max-height: 74vh;
+
+  overflow: hidden;
+
+  background:
+    #0B0B0F;
+}
+
+
+/* ============================================================
+   MODAL VIDEO
+   ============================================================ */
+
+.ai-video-modal-player {
+  display: block;
+
+  width: auto;
+
+  max-width: 100%;
+
+  height: min(74vh, 760px);
+
+  max-height: 74vh;
+
+  object-fit: contain;
+
+  background: #0B0B0F;
+}
+
+
+/* ============================================================
+   MODAL INFORMATION
+   ============================================================ */
+
+.ai-video-modal-info {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 25px;
+
+  padding: 20px 24px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(18, 18, 26, 0.98),
+      rgba(11, 11, 15, 0.98)
+    );
+}
+
+
+/* ============================================================
+   MODAL CATEGORY
+   ============================================================ */
+
+.ai-video-modal-category {
+  display: inline-flex;
+
+  margin-bottom: 6px;
+
+  padding: 4px 8px;
+
+  border: 1px solid rgba(167, 139, 250, 0.25);
+
+  border-radius: 5px;
+
+  color: #C4B5FD;
+
+  background: rgba(167, 139, 250, 0.08);
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.04em;
+}
+
+
+/* ============================================================
+   MODAL TITLE
+   ============================================================ */
+
+.ai-video-modal-info h2 {
+  margin: 0 0 5px;
+
+  color: #ffffff;
+
+  font-size: 22px;
+
+  font-weight: 800;
+
+  line-height: 1.25;
+}
+
+
+/* ============================================================
+   MODAL DESCRIPTION
+   ============================================================ */
+
+.ai-video-modal-info p {
+  max-width: 650px;
+
+  margin: 0;
+
+  color: #A1A1AA;
+
+  font-size: 12px;
+
+  line-height: 1.55;
+}
+
+
+/* ============================================================
+   MODAL TOOLS
+   ============================================================ */
+
+.ai-video-modal-tools {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  justify-content: flex-end;
+
+  gap: 6px;
+
+  flex-shrink: 0;
+
+  max-width: 260px;
+}
+
+
+.ai-video-modal-tool {
+  padding: 6px 9px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 6px;
+
+  color: #D4D4D8;
+
+  background: rgba(255, 255, 255, 0.045);
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* ============================================================
+   MODAL ANIMATIONS
+   ============================================================ */
+
+@keyframes aiModalFadeIn {
+
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
+@keyframes aiModalScaleIn {
+
+  from {
+    opacity: 0;
+
+    transform:
+      scale(0.94)
+      translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      scale(1)
+      translateY(0);
+  }
+
+}
+
+
+/* ============================================================
+   LARGE DESKTOP
+   ============================================================ */
+
+@media (max-width: 1250px) {
+
+  .ai-videos-header {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(420px, 1fr);
+
+    gap: 28px;
+  }
+
+
+  .ai-videos-features {
+    max-width: 560px;
+  }
+
+
+  .ai-videos-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+
+/* ============================================================
+   TABLET
+   ============================================================ */
+
+@media (max-width: 992px) {
+
+  .ai-videos-header {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 24px;
+
+    padding-top: 20px;
+  }
+
+
+  .ai-videos-header-content {
+    max-width: 750px;
+  }
+
+
+  .ai-videos-features {
+    width: 100%;
+
+    max-width: 700px;
+
+    margin-left: 0;
+  }
+
+
+  .ai-videos-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 14px;
+  }
+
+
+  .ai-video-content {
+    padding: 14px;
+  }
+
+
+  .ai-video-title-row h3 {
+    font-size: 14px;
+  }
+
+
+  .ai-video-description {
+    font-size: 11px;
+  }
+
+
+  .ai-video-modal {
+    padding: 20px;
+  }
+
+
+  .ai-video-modal-content {
+    width: min(94vw, 800px);
+  }
+
+
+  .ai-video-modal-info {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 14px;
+  }
+
+
+  .ai-video-modal-tools {
+    justify-content: flex-start;
+
+    max-width: none;
+  }
+
+}
+
+
+/* ============================================================
+   SMALL TABLET
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+  .ai-videos-section {
+    padding-bottom: 55px;
+  }
+
+
+  .ai-videos-container {
+    padding: 0 18px;
+  }
+
+
+  .ai-videos-header {
+    padding-top: 18px;
+
+    gap: 20px;
+  }
+
+
+  .ai-videos-header h2 {
+    font-size: 36px;
+  }
+
+
+  .ai-videos-header-content > p {
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+
+  .ai-videos-features {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 8px;
+  }
+
+
+  .ai-video-feature {
+    min-height: 64px;
+
+    padding: 9px;
+  }
+
+
+  .ai-video-feature-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+
+  .ai-video-feature strong {
+    font-size: 11px;
+  }
+
+
+  .ai-video-feature span {
+    font-size: 9px;
+  }
+
+
+  .ai-videos-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 14px;
+  }
+
+
+  .ai-video-play {
+    width: 48px;
+    height: 48px;
+  }
+
+
+  .ai-videos-bottom {
+    padding: 18px;
+
+    gap: 13px;
+  }
+
+
+  .ai-videos-bottom-content h3 {
+    font-size: 14px;
+  }
+
+
+  .ai-videos-bottom-content p {
+    font-size: 11px;
+  }
+
+
+  /* ==========================================================
+     MODAL TABLET
+     ========================================================== */
+
+  .ai-video-modal {
+    padding: 15px;
+  }
+
+
+  .ai-video-modal-close {
+    top: 12px;
+    right: 12px;
+
+    width: 42px;
+    height: 42px;
+  }
+
+
+  .ai-video-modal-content {
+    width: 96vw;
+
+    max-height: 92vh;
+
+    border-radius: 14px;
+  }
+
+
+  .ai-video-modal-player-wrapper {
+    max-height: 70vh;
+  }
+
+
+  .ai-video-modal-player {
+    width: 100%;
+
+    height: auto;
+
+    max-height: 70vh;
+  }
+
+
+  .ai-video-modal-info {
+    padding: 16px;
+  }
+
+
+  .ai-video-modal-info h2 {
+    font-size: 19px;
+  }
+
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 576px) {
+
+  .ai-videos-container {
+    padding: 0 14px;
+  }
+
+
+  .ai-videos-header {
+    padding-top: 16px;
+
+    gap: 18px;
+  }
+
+
+  .ai-videos-badge {
+    padding: 7px 11px;
+
+    font-size: 11px;
+  }
+
+
+  .ai-videos-header h2 {
+    font-size: 30px;
+
+    line-height: 1.15;
+  }
+
+
+  .ai-videos-header-content > p {
+    font-size: 13px;
+  }
+
+
+  .ai-videos-features {
+    grid-template-columns:
+      1fr 1fr;
+  }
+
+
+  .ai-video-feature {
+    gap: 8px;
+
+    min-height: 58px;
+
+    padding: 8px;
+  }
+
+
+  .ai-video-feature-icon {
+    width: 31px;
+    height: 31px;
+  }
+
+
+  .ai-video-feature-icon svg {
+    width: 15px;
+    height: 15px;
+  }
+
+
+  .ai-video-feature strong {
+    font-size: 10px;
+  }
+
+
+  .ai-video-feature span {
+    font-size: 8px;
+  }
+
+
+  .ai-videos-toolbar {
+    padding-top: 16px;
+  }
+
+
+  .ai-videos-filter {
+    padding: 8px 12px;
+
+    font-size: 12px;
+  }
+
+
+  .ai-videos-grid {
+    grid-template-columns: 1fr;
+
+    gap: 16px;
+  }
+
+
+  .ai-video-media {
+    aspect-ratio: 9 / 13;
+  }
+
+
+  .ai-video-content {
+    padding: 15px;
+  }
+
+
+  .ai-video-title-row {
+    min-height: auto;
+  }
+
+
+  .ai-video-title-row h3 {
+    font-size: 15px;
+  }
+
+
+  .ai-video-description {
+    min-height: auto;
+
+    font-size: 12px;
+
+    -webkit-line-clamp: 4;
+  }
+
+
+  .ai-videos-bottom {
+    align-items: flex-start;
+
+    padding: 16px;
+  }
+
+
+  .ai-videos-bottom-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+
+  .ai-videos-bottom-content h3 {
+    font-size: 13px;
+  }
+
+
+  .ai-videos-bottom-content p {
+    font-size: 10px;
+  }
+
+
+  .ai-videos-bottom-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+
+  /* ==========================================================
+     MOBILE MODAL
+     ========================================================== */
+
+  .ai-video-modal {
+    align-items: center;
+
+    padding: 10px;
+  }
+
+
+  .ai-video-modal-close {
+    top: 10px;
+    right: 10px;
+
+    width: 40px;
+    height: 40px;
+  }
+
+
+  .ai-video-modal-content {
+    width: 100%;
+
+    max-height: 94vh;
+
+    border-radius: 12px;
+  }
+
+
+  .ai-video-modal-player-wrapper {
+    max-height: 72vh;
+  }
+
+
+  .ai-video-modal-player {
+    width: 100%;
+
+    height: auto;
+
+    max-height: 72vh;
+
+    object-fit: contain;
+  }
+
+
+  .ai-video-modal-info {
+    gap: 10px;
+
+    padding: 14px;
+  }
+
+
+  .ai-video-modal-category {
+    font-size: 8px;
+  }
+
+
+  .ai-video-modal-info h2 {
+    font-size: 17px;
+  }
+
+
+  .ai-video-modal-info p {
+    font-size: 10px;
+  }
+
+
+  .ai-video-modal-tools {
+    gap: 5px;
+  }
+
+
+  .ai-video-modal-tool {
+    padding: 5px 7px;
+
+    font-size: 8px;
+  }
+
+}
+
+
+/* ============================================================
+   VERY SMALL DEVICES
+   ============================================================ */
+
+@media (max-width: 380px) {
+
+  .ai-videos-header h2 {
+    font-size: 27px;
+  }
+
+
+  .ai-videos-features {
+    grid-template-columns: 1fr;
+  }
+
+
+  .ai-videos-bottom-arrow {
+    display: none;
+  }
+
+
+  .ai-video-modal-info h2 {
+    font-size: 16px;
+  }
+
+}
+
+
+/* ============================================================
+   ACCESSIBILITY
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ai-video-card,
+  .ai-video-player,
+  .ai-video-play,
+  .ai-video-feature,
+  .ai-videos-bottom-arrow,
+  .ai-video-modal,
+  .ai-video-modal-content,
+  .ai-video-modal-close {
+    transition: none !important;
+
+    animation: none !important;
+  }
+
+}

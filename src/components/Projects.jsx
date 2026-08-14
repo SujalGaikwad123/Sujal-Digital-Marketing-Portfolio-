@@ -101,7 +101,7 @@ export const Projects = () => {
             <TrackVisibility>
               {({ isVisible }) =>
               <div className={isVisible ? "animate__animated animate__fadeIn": ""}>
-                <h2>Projects</h2>
+                <h2>Case Studies</h2>
                 <p>Designed and implemented a user-friendly interface using responsive design principles, ensuring optimal viewing across various devices.
                 Optimized code for speed and efficiency, reducing page load times and enhancing user experience.
                 </p>
@@ -169,7 +169,7 @@ export const Projects = () => {
         </Row>
       </Container>
       <img className="background-image-right" src={colorSharp2}></img>
-      <a href="https://github.com/YashJambure007" className="gitanc">For More Code Details Visit GitHub <FaGithub className="git"/></a>
+      <a href="https://github.com/SujalGaikwad123?tab=overview&from=2026-08-01&to=2026-08-13" className="gitanc">For More Code Details Visit GitHub <FaGithub className="git"/></a>
     </section>
   )
 }

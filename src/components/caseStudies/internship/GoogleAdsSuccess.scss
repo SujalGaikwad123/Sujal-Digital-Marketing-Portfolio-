@@ -1,0 +1,1661 @@
+/* ==========================================================
+   Google Ads Success
+========================================================== */
+
+.google-success {
+  position: relative;
+  padding: 120px 0;
+  background: #0B0B0F;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+      radial-gradient(
+        circle at top left,
+        rgba(167, 139, 250, 0.10),
+        transparent 45%
+      ),
+      radial-gradient(
+        circle at bottom right,
+        rgba(59, 130, 246, 0.08),
+        transparent 45%
+      );
+
+    pointer-events: none;
+  }
+
+  .container {
+    position: relative;
+    z-index: 2;
+  }
+}
+
+/* ==========================================================
+Heading
+========================================================== */
+
+.success-heading {
+  max-width: 920px;
+
+  margin: 0 auto 80px;
+
+  text-align: center;
+
+  .success-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 26px;
+
+    border-radius: 999px;
+
+    background: linear-gradient(135deg, #A78BFA 0%, #2563EB 100%);
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.28);
+
+    margin-bottom: 24px;
+  }
+
+  h2 {
+    color: white;
+
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
+
+    font-weight: 800;
+
+    margin-bottom: 24px;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 1.08rem;
+
+    line-height: 1.9;
+  }
+}
+
+.dashboard-report-btn {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  height: 54px;
+
+  min-width: 220px;
+
+  padding: 0 24px;
+
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  color: #fff !important;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: 0.35s ease;
+
+  svg {
+    width: 18px;
+
+    height: 18px;
+
+    flex-shrink: 0;
+  }
+
+  span {
+    line-height: 1;
+  }
+
+  &:hover {
+    background: rgba(167, 139, 250, 0.1);
+
+    border-color: #A78BFA;
+
+    color: #fff;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 16px 35px rgba(167, 139, 250, 0.18);
+  }
+
+  .report-btn {
+    width: 100%;
+
+    height: 58px;
+
+    background: transparent;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 12px;
+
+    padding: 0;
+
+    transition: 0.35s ease;
+
+    &:hover {
+      border-color: #A78BFA;
+
+      background: rgba(139, 92, 246, 0.08);
+
+      transform: translateY(-3px);
+    }
+  }
+
+  .report-btn-content {
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #fff;
+
+    font-size: 15px;
+
+    font-weight: 600;
+  }
+
+  .report-btn-content svg {
+    width: 18px;
+
+    height: 18px;
+
+    flex-shrink: 0;
+  }
+}
+
+/* ==========================================================
+Achievement Banner
+========================================================== */
+
+.achievement-banner {
+  display: flex;
+
+  gap: 35px;
+
+  align-items: center;
+
+  padding: 40px;
+
+  border-radius: 30px;
+
+  margin-bottom: 70px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(167, 139, 250, 0.10),
+    rgba(167, 139, 250, 0.08)
+  );
+
+  border: 1px solid rgba(167, 139, 250, 0.18);
+
+  backdrop-filter: blur(20px);
+
+  position: relative;
+
+  overflow: hidden;
+
+  &::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.05),
+      transparent
+    );
+
+    transform: translateX(-100%);
+
+    transition: 0.8s;
+  }
+
+  &:hover::before {
+    transform: translateX(100%);
+  }
+}
+
+.achievement-icon {
+  width: 95px;
+
+  height: 95px;
+
+  flex-shrink: 0;
+
+  border-radius: 24px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: linear-gradient(135deg, #7C3AED, #A78BFA);
+
+  box-shadow: 0 20px 45px rgba(124, 58, 237, 0.25);
+
+  svg {
+    width: 48px;
+
+    height: 48px;
+
+    color: #111;
+  }
+}
+
+.achievement-content {
+  span {
+    display: inline-block;
+
+    color: #C4B5FD;
+
+    text-transform: uppercase;
+
+    font-size: 0.82rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.12em;
+
+    margin-bottom: 14px;
+  }
+
+  h3 {
+    color: white;
+
+    font-size: 2rem;
+
+    font-weight: 800;
+
+    margin-bottom: 16px;
+
+    line-height: 1.3;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.72);
+
+    line-height: 1.9;
+
+    margin: 0;
+  }
+}
+
+/* ==========================================================
+Featured Campaign Card
+========================================================== */
+
+.featured-campaign {
+  position: relative;
+
+  margin-bottom: 80px;
+
+  padding: 45px;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(24px);
+
+  transition: 0.35s;
+
+  &:hover {
+    transform: translateY(-8px);
+
+    border-color: #A78BFA;
+
+    box-shadow: 0 25px 60px rgba(167, 139, 250, 0.20);
+  }
+}
+
+.campaign-info {
+  .badge {
+    margin-bottom: 22px;
+
+    padding: 8px 18px;
+
+    border-radius: 999px;
+  }
+
+  h3 {
+    color: white;
+
+    font-size: 2.2rem;
+
+    font-weight: 800;
+
+    margin-bottom: 18px;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.72);
+
+    line-height: 1.9;
+
+    margin-bottom: 28px;
+  }
+}
+
+.campaign-tags {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 14px;
+
+  span {
+    padding: 10px 18px;
+
+    border-radius: 999px;
+
+    background: rgba(167, 139, 250, 0.12);
+
+    border: 1px solid rgba(167, 139, 250, 0.25);
+
+    color: white;
+
+    font-size: 0.92rem;
+
+    transition: 0.3s;
+
+    &:hover {
+      background: #A78BFA;
+
+      transform: translateY(-4px);
+    }
+  }
+}
+
+/* ==========================================================
+Campaign Overview
+========================================================== */
+
+.campaign-overview {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.overview-item {
+  padding: 18px 22px;
+
+  border-radius: 18px;
+
+  background: #1A1A24;
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+
+  transition: 0.35s;
+
+  &:hover {
+    border-color: #A78BFA;
+
+    transform: translateX(6px);
+  }
+
+  span {
+    display: block;
+
+    color: #A78BFA;
+
+    text-transform: uppercase;
+
+    font-size: 0.76rem;
+
+    margin-bottom: 8px;
+
+    letter-spacing: 0.08em;
+
+    font-weight: 700;
+  }
+
+  strong {
+    color: white;
+
+    font-size: 1.05rem;
+
+    font-weight: 700;
+  }
+}
+
+/* ==========================================================
+Buttons
+========================================================== */
+
+.featured-actions {
+  display: flex;
+
+  gap: 18px;
+
+  margin-top: 40px;
+
+  .btn {
+    height: 54px;
+
+    padding: 0 26px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    border-radius: 14px;
+
+    font-weight: 600;
+
+    transition: 0.35s;
+  }
+
+  .btn:first-child {
+    background: linear-gradient(135deg, #A78BFA, #7C3AED);
+
+    border: none;
+
+    &:hover {
+      transform: translateY(-4px);
+
+      box-shadow: 0 18px 40px rgba(139, 92, 246, 0.3);
+    }
+  }
+
+  .btn-outline-light {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    background: rgba(255, 255, 255, 0.03);
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+  }
+}
+
+/* ==========================================================
+   KPI Heading
+========================================================== */
+
+.kpi-heading {
+  text-align: center;
+  margin-bottom: 55px;
+
+  svg {
+    color: #A78BFA;
+    margin-bottom: 18px;
+  }
+
+  h3 {
+    color: #fff;
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.7);
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+  }
+}
+
+/* ==========================================================
+   KPI Cards
+========================================================== */
+
+.kpi-card {
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 35px;
+
+  transition: 0.35s ease;
+
+  backdrop-filter: blur(20px);
+
+  text-align: center;
+
+  &::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(135deg, rgba(167, 139, 250, 0.08), transparent);
+
+    opacity: 0;
+
+    transition: 0.35s;
+  }
+
+  &:hover {
+    transform: translateY(-10px);
+
+    border-color: #A78BFA;
+
+    box-shadow: 0 25px 60px rgba(167, 139, 250, 0.18);
+
+    &::before {
+      opacity: 1;
+    }
+
+    .kpi-icon {
+      transform: scale(1.08);
+    }
+  }
+}
+
+.kpi-icon {
+  width: 74px;
+
+  height: 74px;
+
+  margin: auto auto 24px;
+
+  border-radius: 22px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: rgba(167, 139, 250, 0.12);
+
+  transition: 0.35s;
+
+  svg {
+    color: #ffffff;
+
+    font-weight: 700;
+
+    width: 34px;
+
+    height: 34px;
+  }
+}
+
+.kpi-card h2 {
+  color: #fff;
+
+  font-size: 2.8rem;
+
+  font-weight: 800;
+
+  margin-bottom: 10px;
+}
+
+.kpi-card span {
+  color: rgba(255, 255, 255, 0.65);
+
+  font-size: 0.95rem;
+}
+
+/* ==========================================================
+   Dashboard Showcase
+========================================================== */
+
+.dashboard-showcase {
+  margin-top: 110px;
+}
+
+.dashboard-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 30px;
+
+  flex-wrap: wrap;
+}
+
+.dashboard-header-left {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.dashboard-image {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 28px;
+
+  cursor: pointer;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+
+  img {
+    width: 100%;
+
+    display: block;
+
+    transition: 0.6s;
+  }
+
+  &:hover {
+    img {
+      transform: scale(1.03);
+    }
+
+    .dashboard-overlay {
+      opacity: 1;
+    }
+  }
+}
+
+.dashboard-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 18px;
+
+  background: rgba(5, 10, 20, 0.78);
+
+  backdrop-filter: blur(8px);
+
+  opacity: 0;
+
+  transition: 0.35s;
+
+  svg {
+    color: white;
+  }
+
+  span {
+    color: white;
+
+    font-weight: 600;
+
+    font-size: 1rem;
+  }
+}
+
+/* ==========================================================
+   Campaign Highlights
+========================================================== */
+
+.campaign-highlights {
+  margin-top: 110px;
+}
+
+.highlight-card {
+  height: 100%;
+
+  background: rgba(255, 255, 255, 0.03);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  text-align: center;
+
+  transition: 0.35s;
+
+  &:hover {
+    transform: translateY(-8px);
+
+    border-color: #A78BFA;
+
+    box-shadow: 0 20px 50px rgba(167, 139, 250, 0.18);
+  }
+}
+
+.highlight-icon {
+  width: 70px;
+
+  height: 70px;
+
+  margin: auto auto 22px;
+
+  border-radius: 20px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: rgba(167, 139, 250, 0.12);
+
+  svg {
+    color: #A78BFA;
+
+    width: 34px;
+
+    height: 34px;
+  }
+}
+
+.highlight-card p {
+  color: rgba(255, 255, 255, 0.72);
+
+  line-height: 1.8;
+
+  margin: 0;
+}
+
+/* ==========================================================
+   Achievement Section
+========================================================== */
+
+.campaign-achievement {
+  margin-top: 120px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 45px;
+
+  align-items: center;
+
+  padding: 50px;
+
+  border-radius: 32px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(251, 191, 36, 0.1),
+    rgba(167, 139, 250, 0.08)
+  );
+
+  border: 1px solid rgba(167, 139, 250, 0.20);
+}
+
+.achievement-left {
+  span {
+    color: #A78BFA;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.12em;
+  }
+
+  h2 {
+    color: white;
+
+    font-size: 6rem;
+
+    font-weight: 800;
+
+    margin: 20px 0 5px;
+
+    line-height: 1;
+  }
+
+  h3 {
+    color: white;
+
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.72);
+
+    line-height: 1.9;
+  }
+}
+
+.achievement-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+}
+
+.achievement-grid div {
+  background: rgba(255, 255, 255, 0.05);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 20px;
+
+  padding: 24px;
+
+  text-align: center;
+
+  transition: 0.3s;
+
+  &:hover {
+    transform: translateY(-6px);
+
+    border-color: #A78BFA;
+  }
+
+  h4 {
+    color: #fff;
+
+    font-size: 2rem;
+
+    margin-bottom: 8px;
+
+    font-weight: 800;
+  }
+
+  span {
+    color: rgba(255, 255, 255, 0.65);
+  }
+}
+
+/* ==========================================================
+   Campaign Gallery
+========================================================== */
+
+.campaign-gallery {
+  margin-top: 120px;
+}
+
+.gallery-card {
+  height: 100%;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.03);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  transition: 0.35s;
+
+  &:hover {
+    transform: translateY(-8px);
+
+    border-color: #A78BFA;
+
+    .gallery-image img {
+      transform: scale(1.05);
+    }
+
+    .gallery-overlay {
+      opacity: 1;
+    }
+  }
+}
+
+.gallery-image {
+  position: relative;
+
+  overflow: hidden;
+
+  img {
+    width: 100%;
+
+    height: 240px;
+
+    object-fit: cover;
+
+    transition: 0.55s;
+  }
+}
+
+.gallery-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: rgba(5, 10, 20, 0.75);
+
+  opacity: 0;
+
+  transition: 0.35s;
+
+  svg {
+    color: white;
+
+    width: 42px;
+
+    height: 42px;
+  }
+}
+
+.gallery-content {
+  padding: 24px;
+
+  h4 {
+    color: white;
+
+    margin-bottom: 12px;
+
+    font-size: 1.2rem;
+
+    font-weight: 700;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.68);
+
+    line-height: 1.75;
+
+    margin: 0;
+  }
+}
+/* ==========================================================
+   Campaign Insights
+========================================================== */
+
+.campaign-insights {
+  margin-top: 120px;
+}
+
+.insight-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  height: 100%;
+
+  padding: 22px 28px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-left: 4px solid #A78BFA;
+
+  border-radius: 18px;
+
+  transition: 0.35s;
+
+  &:hover {
+    transform: translateY(-6px);
+
+    border-color: #A78BFA;
+
+    box-shadow: 0 18px 45px rgba(167, 139, 250, 0.18);
+
+    background: linear-gradient(
+      180deg,
+      rgba(139, 92, 246, 0.08),
+      rgba(255, 255, 255, 0.03)
+    );
+
+    .insight-number {
+      background: linear-gradient(135deg, #2563EB, #7C3AED);
+
+      border-color: rgba(139, 92, 246, 0.35);
+
+      color: #fff;
+
+      transform: scale(1.08);
+
+      box-shadow: 0 12px 28px rgba(124, 58, 237, 0.28);
+    }
+  }
+}
+
+.insight-number {
+  width: 48px;
+
+  height: 48px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 14px;
+
+  background: rgba(139, 92, 246, 0.12);
+
+  border: 1px solid rgba(139, 92, 246, 0.25);
+
+  color: #A78BFA;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  transition: 0.35s;
+}
+
+.insight-card p {
+  margin: 0;
+
+  color: #e5e7eb;
+
+  font-size: 16px;
+
+  font-weight: 500;
+
+  line-height: 1.8;
+}
+
+/* ==========================================================
+   Report Section
+========================================================== */
+
+.report-section {
+  margin-top: 120px;
+
+  padding: 55px;
+
+  border-radius: 30px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.05),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(20px);
+}
+
+.report-content {
+  .badge {
+    background: rgba(139, 92, 246, 0.15);
+
+    color: #ffffff;
+
+    margin-bottom: 20px;
+
+    padding: 8px 18px;
+  }
+
+  h3 {
+    color: white;
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    margin-bottom: 18px;
+  }
+
+  p {
+    color: rgba(255, 255, 255, 0.72);
+
+    line-height: 1.9;
+
+    margin-bottom: 30px;
+  }
+
+  ul {
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 18px;
+  }
+
+  li {
+    position: relative;
+
+    padding-left: 26px;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    &::before {
+      content: "✓";
+
+      position: absolute;
+
+      left: 0;
+
+      color: #A78BFA;
+
+      font-weight: bold;
+    }
+  }
+}
+
+.report-download {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100%;
+
+  .btn {
+    width: 100%;
+
+    max-width: 300px;
+
+    height: 60px;
+
+    border-radius: 16px;
+
+    background: linear-gradient(135deg, #A78BFA, #7C3AED);
+
+    border: none;
+
+    font-weight: 600;
+
+    transition: 0.35s;
+
+    &:hover {
+      transform: translateY(-4px);
+
+      box-shadow: 0 18px 40px rgba(139, 92, 246, 0.28);
+    }
+  }
+}
+
+/* ==========================================================
+   Final Achievement
+========================================================== */
+
+.final-achievement {
+  margin-top: 120px;
+
+  text-align: center;
+
+  padding: 70px 40px;
+
+  border-radius: 32px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(251, 191, 36, 0.1),
+    rgba(167, 139, 250, 0.1)
+  );
+
+  border: 1px solid rgba(167, 139, 250, 0.18);
+}
+
+.achievement-badge {
+  width: 100px;
+
+  height: 100px;
+
+  margin: auto auto 30px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: linear-gradient(135deg, #A78BFA, #A78BFA);
+
+  box-shadow: 0 20px 50px rgba(124, 58, 237, 0.30);
+
+  svg {
+    width: 48px;
+
+    height: 48px;
+
+    color: #12121A;
+  }
+}
+
+.final-achievement h2 {
+  color: white;
+
+  font-size: clamp(2.3rem, 4vw, 3.6rem);
+
+  font-weight: 800;
+
+  margin-bottom: 25px;
+}
+
+.final-achievement p {
+  max-width: 760px;
+
+  margin: auto;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  line-height: 2;
+}
+
+.achievement-tags {
+  display: flex;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  gap: 14px;
+
+  margin-top: 40px;
+
+  span {
+    padding: 12px 22px;
+
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    color: white;
+
+    transition: 0.3s;
+
+    &:hover {
+      background: #A78BFA;
+
+      transform: translateY(-4px);
+    }
+  }
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media (max-width: 1200px) {
+  .campaign-achievement {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 992px) {
+  .featured-campaign,
+  .report-section {
+    padding: 35px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .google-success {
+    padding: 90px 0;
+  }
+
+  .achievement-banner {
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .featured-actions {
+    flex-direction: column;
+  }
+
+  .report-content ul {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .featured-campaign,
+  .report-section,
+  .final-achievement {
+    padding: 24px;
+  }
+
+  .success-heading h2 {
+    font-size: 2rem;
+  }
+
+  .achievement-left h2 {
+    font-size: 4rem;
+  }
+
+  .dashboard-header h3 {
+    font-size: 1.6rem;
+  }
+}
+
+/* ==========================================================
+   Floating Animation
+========================================================== */
+
+@keyframes floatCard {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.kpi-card:nth-child(odd) {
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+.kpi-card:nth-child(even) {
+  animation: floatCard 7s ease-in-out infinite;
+}
+
+/* ==========================================================
+   Scrollbar
+========================================================== */
+
+.dashboard-showcase::-webkit-scrollbar,
+.campaign-gallery::-webkit-scrollbar {
+  width: 8px;
+}
+
+.dashboard-showcase::-webkit-scrollbar-thumb,
+.campaign-gallery::-webkit-scrollbar-thumb {
+  background: rgba(167, 139, 250, 0.45);
+
+  border-radius: 999px;
+}
+
+.dashboard-showcase::-webkit-scrollbar-track,
+.campaign-gallery::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ==========================================
+Image Preview Modal
+========================================== */
+
+.image-preview-modal {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(5, 8, 16, 0.88);
+
+  backdrop-filter: blur(14px);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 40px;
+
+  z-index: 99999;
+
+  animation: fadeIn 0.25s ease;
+}
+
+.image-preview-content {
+  position: relative;
+
+  width: min(1600px, 95vw);
+
+  max-height: 92vh;
+}
+
+.image-preview-content img {
+  width: 100%;
+
+  max-height: 92vh;
+
+  object-fit: contain;
+
+  border-radius: 22px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+}
+
+.image-preview-close {
+  position: absolute;
+
+  top: -18px;
+
+  right: -18px;
+
+  width: 52px;
+
+  height: 52px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #22222D;
+
+  color: #ffffff;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-size: 22px;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.image-preview-close:hover {
+  background: linear-gradient(135deg, #2563EB, #7C3AED);
+
+  color: #ffffff;
+
+  transform: rotate(90deg);
+
+  box-shadow: 0 15px 35px rgba(124, 58, 237, 0.35);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+/*=========================================================
+Campaign Evidence
+=========================================================*/
+
+.campaign-evidence{
+    margin-top:120px;
+}
+
+.evidence-card{
+
+    height:100%;
+
+    overflow:hidden;
+
+    border-radius:26px;
+
+    background:linear-gradient(
+        180deg,
+        rgba(255,255,255,.05),
+        rgba(255,255,255,.02)
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+    &:hover{
+
+        transform:translateY(-8px);
+
+        border-color:#A78BFA;
+
+        box-shadow:
+        0 22px 55px rgba(124,58,237,.18);
+
+        .evidence-image img{
+            
+            transform:scale(1.04);
+
+        }
+
+        .gallery-overlay{
+
+            opacity:1;
+
+        }
+
+    }
+
+}
+
+.evidence-image{
+
+    position:relative;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    img{
+
+        width:100%;
+
+        height:340px;
+    object-fit:cover;
+
+
+        transition:.55s;
+
+    }
+
+}
+
+.evidence-content{
+
+    padding:28px;
+
+    h4{
+
+        color:#fff;
+
+        font-size:1.35rem;
+
+        font-weight:700;
+
+        margin-bottom:14px;
+
+    }
+
+    p{
+
+        color:rgba(255,255,255,.72);
+
+        line-height:1.8;
+
+        margin:0;
+
+    }
+
+}

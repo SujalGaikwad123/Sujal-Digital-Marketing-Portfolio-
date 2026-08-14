@@ -1,0 +1,838 @@
+/* ===================================================
+   PORTFOLIO HERO
+=================================================== */
+
+.portfolio-header {
+    max-width: 850px;
+    margin: 0 auto 70px;
+}
+
+.portfolio-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 18px;
+    border: 1px solid rgba(167, 139, 250, 0.18);
+    border-radius: 50px;
+    background: rgba(167, 139, 250, 0.06);
+    color: #C4B5FD;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.portfolio-title {
+    font-size: 64px;
+    line-height: 1.1;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 22px;
+}
+
+.portfolio-title span {
+    background: linear-gradient(
+        90deg,
+        #A78BFA,
+        #6D5DF5,
+        #4F8CFF
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.portfolio-description {
+    max-width: 760px;
+    margin: auto;
+    color: #A1A1AA;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+
+/* ===================================================
+   TABS
+=================================================== */
+
+.portfolio-tabs {
+    background: #12121A;
+    padding: 8px;
+    border-radius: 16px;
+    border: 1px solid rgba(167, 139, 250, 0.12);
+
+    /* Keep tab content close */
+    margin-bottom: 18px;
+}
+
+.portfolio-tabs .mantine-Tabs-tab {
+    color: #A1A1AA;
+    border-radius: 12px;
+    font-weight: 600;
+    transition:
+        color 0.35s ease,
+        background 0.35s ease,
+        transform 0.35s ease;
+    height: 54px;
+}
+
+.portfolio-tabs .mantine-Tabs-tab:hover {
+    color: #FFFFFF;
+    background: rgba(167, 139, 250, 0.08);
+}
+
+.portfolio-tabs .mantine-Tabs-tab[data-active] {
+    background: linear-gradient(
+        90deg,
+        #A78BFA,
+        #6D5DF5,
+        #4F8CFF
+    );
+    color: #FFFFFF;
+}
+
+
+/* ===================================================
+   CATEGORY CARD
+=================================================== */
+
+.portfolio-category-card {
+    background: #1A1A24 !important;
+    overflow: hidden;
+    border: 1px solid rgba(167, 139, 250, 0.10) !important;
+    transition:
+        transform 0.45s ease,
+        box-shadow 0.45s ease,
+        border-color 0.45s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.portfolio-category-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 30px 60px rgba(124, 92, 237, 0.22),
+        0 0 25px rgba(79, 140, 255, 0.06);
+
+    border-color: rgba(167, 139, 250, 0.30) !important;
+}
+
+
+/* ===================================================
+   CATEGORY CARD IMAGE
+=================================================== */
+
+.portfolio-card-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-card-image img {
+    display: block;
+    width: 100%;
+    transition: transform 0.6s ease;
+}
+
+.portfolio-category-card:hover .portfolio-card-image img {
+    transform: scale(1.08);
+}
+
+
+/* ===================================================
+   IMAGE OVERLAY
+=================================================== */
+
+.portfolio-card-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(11, 11, 15, 0.95) 5%,
+        rgba(11, 11, 15, 0.70) 30%,
+        rgba(11, 11, 15, 0.15) 65%,
+        transparent 100%
+    );
+
+    transition: background 0.45s ease;
+}
+
+
+/* ===================================================
+   CARD ACCENT
+=================================================== */
+
+.portfolio-card-accent {
+    width: 72px;
+    height: 4px;
+
+    border-radius: 50px;
+
+    margin: 14px 0 18px;
+
+    background: linear-gradient(
+        90deg,
+        #A78BFA,
+        #6D5DF5,
+        #4F8CFF
+    );
+
+    transition: width 0.35s ease;
+}
+
+
+/* ===================================================
+   CARD CONTENT
+=================================================== */
+
+.portfolio-card-content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    z-index: 10;
+
+    padding: 28px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    min-height: 180px;
+
+    /*
+     * Important:
+     * Allow the arrow and button shadow to remain visible.
+     */
+    overflow: visible;
+}
+
+.portfolio-card-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    margin-bottom: 20px;
+}
+
+.portfolio-card-title {
+    color: #FFFFFF;
+
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.15;
+
+    margin: 0;
+
+    transition:
+        transform 0.35s ease,
+        color 0.35s ease;
+}
+
+.portfolio-card-description {
+    color: #C4C4CC;
+
+    line-height: 1.7;
+    font-size: 15px;
+
+    margin: 0;
+
+    transition:
+        color 0.35s ease,
+        transform 0.35s ease;
+}
+
+
+/* ===================================================
+   EXPLORE CASE STUDIES BUTTON
+=================================================== */
+
+.portfolio-card-button {
+    width: 100% !important;
+
+    min-height: 46px !important;
+    height: 46px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 10px !important;
+
+    padding: 0 22px !important;
+
+    margin: 0 !important;
+
+    border: 1px solid rgba(167, 139, 250, 0.28) !important;
+
+    border-radius: 14px !important;
+
+    /*
+     * Normal state:
+     * Clean premium blue/purple gradient.
+     */
+    background: linear-gradient(
+        135deg,
+        #4F8CFF 0%,
+        #6D5DF5 100%
+    ) !important;
+
+    color: #FFFFFF !important;
+
+    font-size: 15px !important;
+    font-weight: 700 !important;
+
+    line-height: 1 !important;
+
+    text-decoration: none !important;
+
+    white-space: nowrap !important;
+
+    overflow: visible !important;
+
+    box-shadow:
+        0 8px 22px rgba(79, 140, 255, 0.16),
+        0 5px 16px rgba(109, 93, 245, 0.12);
+
+    cursor: pointer;
+
+    /*
+     * Do NOT transition every property.
+     * This prevents Mantine from producing strange
+     * hover/color behavior.
+     */
+    transition:
+        transform 0.30s ease,
+        background 0.30s ease,
+        border-color 0.30s ease,
+        box-shadow 0.30s ease !important;
+}
+
+
+/* ===================================================
+   BUTTON HOVER
+=================================================== */
+
+.portfolio-card-button:hover {
+    /*
+     * Slight lift only.
+     */
+    transform: translateY(-3px) !important;
+
+    /*
+     * Subtle brighter gradient.
+     * This is intentionally not a completely different color.
+     */
+    background: linear-gradient(
+        135deg,
+        #6D5DF5 0%,
+        #7567F4 45%,
+        #4F8CFF 100%
+    ) !important;
+
+    color: #FFFFFF !important;
+
+    border-color: rgba(196, 181, 253, 0.70) !important;
+
+    box-shadow:
+        0 14px 32px rgba(79, 140, 255, 0.24),
+        0 8px 24px rgba(109, 93, 245, 0.20),
+        0 0 24px rgba(167, 139, 250, 0.10);
+}
+
+
+/* ===================================================
+   BUTTON TEXT
+=================================================== */
+
+.portfolio-card-button > span:first-child {
+    display: inline-block;
+
+    line-height: 1;
+
+    transition: transform 0.30s ease;
+}
+
+
+/* ===================================================
+   ARROW
+=================================================== */
+
+.portfolio-arrow {
+    display: inline-flex !important;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 22px;
+    min-width: 22px;
+
+    height: 22px;
+
+    margin-left: 0 !important;
+
+    padding: 0 !important;
+
+    font-size: 19px;
+
+    font-weight: 700;
+
+    line-height: 1;
+
+    flex-shrink: 0;
+
+    /*
+     * Keep arrow inside its own box.
+     * This prevents it from being clipped.
+     */
+    position: relative;
+
+    transform: translateX(0);
+
+    transition:
+        transform 0.30s ease,
+        opacity 0.30s ease;
+}
+
+
+/* ===================================================
+   CARD HOVER → ARROW
+=================================================== */
+
+.portfolio-category-card:hover .portfolio-arrow {
+    transform: translateX(5px);
+}
+
+
+/* ===================================================
+   CARD HOVER → BUTTON
+=================================================== */
+
+.portfolio-category-card:hover .portfolio-card-button {
+    transform: translateY(-3px);
+}
+
+
+/* ===================================================
+   CARD HOVER → BUTTON TEXT
+=================================================== */
+
+.portfolio-category-card:hover .portfolio-card-button > span:first-child {
+    transform: translateX(-1px);
+}
+
+
+/* ===================================================
+   BUTTON ACTIVE
+=================================================== */
+
+.portfolio-card-button:active {
+    transform: translateY(-1px) !important;
+}
+
+
+/* ===================================================
+   KEYBOARD FOCUS
+=================================================== */
+
+.portfolio-card-button:focus-visible {
+    outline: 2px solid #A78BFA !important;
+    outline-offset: 3px;
+}
+
+
+/* ===================================================
+   CARD HOVER EFFECTS
+=================================================== */
+
+.portfolio-category-card:hover .portfolio-card-title {
+    transform: translateY(-4px);
+}
+
+.portfolio-category-card:hover .portfolio-card-description {
+    color: #E4E4E7;
+}
+
+.portfolio-category-card:hover .portfolio-card-overlay {
+    background: linear-gradient(
+        to top,
+        rgba(11, 11, 15, 0.98) 0%,
+        rgba(11, 11, 15, 0.82) 32%,
+        rgba(11, 11, 15, 0.30) 70%,
+        transparent 100%
+    );
+}
+
+.portfolio-category-card:hover .portfolio-card-accent {
+    width: 110px;
+}
+
+
+/* ===================================================
+   IMAGE RADIUS
+=================================================== */
+
+.portfolio-category-card .mantine-Card-section {
+    overflow: hidden;
+}
+
+.portfolio-card-image img {
+    border-radius: 24px;
+}
+
+
+/* ===================================================
+   GRID SPACING
+=================================================== */
+
+.case-studies-page .row {
+    row-gap: 28px;
+}
+
+
+/* ===================================================
+   GLOBAL TRANSITIONS
+=================================================== */
+
+.portfolio-category-card,
+.portfolio-card-title,
+.portfolio-card-description,
+.portfolio-card-overlay,
+.portfolio-card-accent,
+.portfolio-card-image img {
+    transition:
+        transform 0.4s ease,
+        color 0.4s ease,
+        background 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease,
+        width 0.4s ease;
+}
+
+
+/* ===================================================
+   INTERNSHIP TAGS
+=================================================== */
+
+.internship-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 22px;
+    margin-bottom: 24px;
+}
+
+.internship-tag {
+    padding: 7px 14px;
+
+    border-radius: 999px;
+
+    background: rgba(167, 139, 250, 0.10);
+
+    border: 1px solid rgba(167, 139, 250, 0.28);
+
+    color: #C4B5FD;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+
+    transition:
+        background 0.30s ease,
+        border-color 0.30s ease,
+        transform 0.30s ease;
+}
+
+.internship-card:hover .internship-tag {
+    background: rgba(167, 139, 250, 0.16);
+    border-color: rgba(167, 139, 250, 0.45);
+}
+
+
+/* ===================================================
+   PORTFOLIO BACK BUTTON
+=================================================== */
+
+.portfolio-back-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #A78BFA !important;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    padding: 0;
+
+    margin-bottom: 30px;
+
+    transition:
+        color 0.30s ease,
+        transform 0.30s ease;
+}
+
+.portfolio-back-btn:hover {
+    color: #FFFFFF !important;
+}
+
+.portfolio-back-btn svg {
+    transition: transform 0.30s ease;
+}
+
+.portfolio-back-btn:hover svg {
+    transform: translateX(-5px);
+}
+
+
+/* ===================================================
+   AI VIDEOS TAB — SPACING FIX
+=================================================== */
+
+/*
+ * Removes the extra top padding applied by Mantine
+ * to tab panels.
+ */
+
+.mantine-Tabs-panel {
+    padding-top: 0 !important;
+}
+
+
+/*
+ * Keep AI Videos section directly below tabs.
+ */
+
+.ai-videos-section {
+    margin-top: 0 !important;
+}
+
+
+/* ===================================================
+   DIGITAL TRAINEE
+   SHOW COMPLETE IMAGE
+=================================================== */
+
+/*
+ * Your InternshipProjects component currently uses:
+ *
+ * <img
+ *   src={project.heroImage || project.hero?.image}
+ *   alt={project.client}
+ * />
+ *
+ * Therefore we target the image through its alt text.
+ *
+ * This prevents the Digital Trainee image from being
+ * cropped while keeping the other internship images
+ * unchanged.
+ */
+
+.internship-card-image img[alt="Digital Trainee"] {
+    object-fit: contain !important;
+    object-position: center center !important;
+    background: #FFFFFF;
+}
+
+
+/*
+ * Fallback for case-insensitive variations of the
+ * Digital Trainee client name.
+ */
+
+.internship-card-image img[alt*="Digital Trainee"] {
+    object-fit: contain !important;
+    object-position: center center !important;
+    background: #FFFFFF;
+}
+
+
+/* ===================================================
+   RESPONSIVE — LARGE TABLETS
+=================================================== */
+
+@media (max-width: 1200px) {
+
+    .portfolio-title {
+        font-size: 56px;
+    }
+
+}
+
+
+/* ===================================================
+   RESPONSIVE — TABLETS
+=================================================== */
+
+@media (max-width: 992px) {
+
+    .portfolio-title {
+        font-size: 46px;
+    }
+
+    .portfolio-description {
+        font-size: 17px;
+    }
+
+    .portfolio-card-title {
+        font-size: 28px;
+    }
+
+}
+
+
+/* ===================================================
+   RESPONSIVE — MOBILE
+=================================================== */
+
+@media (max-width: 768px) {
+
+    .portfolio-header {
+        margin-bottom: 50px;
+    }
+
+    .portfolio-title {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .portfolio-description {
+        font-size: 16px;
+    }
+
+    .portfolio-tabs {
+        padding: 6px;
+
+        /* Keep mobile spacing compact */
+        margin-bottom: 14px;
+    }
+
+    .portfolio-tabs .mantine-Tabs-tab {
+        height: 48px;
+        font-size: 14px;
+    }
+
+    .portfolio-card-content {
+        padding: 22px;
+    }
+
+    .portfolio-card-title {
+        font-size: 24px;
+    }
+
+    .portfolio-card-description {
+        font-size: 14px;
+    }
+
+    .portfolio-card-button {
+        min-height: 44px !important;
+        height: 44px !important;
+
+        padding: 0 18px !important;
+
+        font-size: 14px !important;
+    }
+
+    .portfolio-arrow {
+        width: 20px;
+        min-width: 20px;
+        height: 20px;
+
+        font-size: 18px;
+    }
+
+}
+
+
+/* ===================================================
+   RESPONSIVE — SMALL MOBILE
+=================================================== */
+
+@media (max-width: 576px) {
+
+    .portfolio-title {
+        font-size: 32px;
+    }
+
+    .portfolio-description {
+        font-size: 15px;
+    }
+
+    .portfolio-card-title {
+        font-size: 22px;
+    }
+
+    .portfolio-card-content {
+        min-height: 160px;
+        padding: 20px;
+    }
+
+    .portfolio-card-accent {
+        width: 60px;
+    }
+
+    .portfolio-tabs {
+        margin-bottom: 12px;
+    }
+
+    .portfolio-card-button {
+        min-height: 42px !important;
+        height: 42px !important;
+
+        padding: 0 15px !important;
+
+        font-size: 13px !important;
+
+        gap: 8px !important;
+    }
+
+    .portfolio-arrow {
+        width: 19px;
+        min-width: 19px;
+
+        height: 19px;
+
+        font-size: 17px;
+    }
+
+}
+
+
+/* ===================================================
+   VERY SMALL MOBILE
+=================================================== */
+
+@media (max-width: 400px) {
+
+    .portfolio-title {
+        font-size: 28px;
+    }
+
+    .portfolio-card-title {
+        font-size: 20px;
+    }
+
+    .portfolio-card-content {
+        padding: 18px;
+    }
+
+    .portfolio-card-description {
+        font-size: 13px;
+    }
+
+    .portfolio-card-button {
+        padding: 0 13px !important;
+        font-size: 12px !important;
+    }
+
+}

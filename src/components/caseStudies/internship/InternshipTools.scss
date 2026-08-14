@@ -1,0 +1,420 @@
+.internship-tools {
+
+  position: relative;
+  padding: 110px 0;
+  background: #0B0B0F;
+  overflow: hidden;
+
+  &::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 520px;
+    height: 520px;
+
+    top: -220px;
+    left: -150px;
+
+    border-radius: 50%;
+
+    background: rgba(167,139,250,.08);
+
+    filter: blur(140px);
+
+  }
+
+  &::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    bottom: -180px;
+    right: -120px;
+
+    border-radius: 50%;
+
+    background: rgba(167,139,250,.08);
+
+    filter: blur(130px);
+
+  }
+
+  .container {
+
+    position: relative;
+
+    z-index: 2;
+
+  }
+
+}
+
+/* ===================================================== */
+
+.tools-heading {
+
+  max-width: 760px;
+
+  margin: auto;
+
+  margin-bottom: 70px;
+
+  text-align: center;
+
+}
+
+.tools-heading span {
+
+  display: inline-block;
+
+  padding: 8px 18px;
+
+  border-radius: 50px;
+
+  background: rgba(167,139,250,.12);
+
+  color: #C4B5FD;
+
+  font-size: .82rem;
+
+  font-weight: 600;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+
+  margin-bottom: 18px;
+
+}
+
+.tools-heading h2 {
+
+  color: #FFFFFF;
+
+  font-size: 3rem;
+
+  font-weight: 800;
+
+  margin-bottom: 20px;
+
+}
+
+.tools-heading p {
+
+  color: #A1A1AA;
+
+  line-height: 1.9;
+
+  font-size: 1.05rem;
+
+}
+
+/* ===================================================== */
+
+.tool-card {
+
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  background: rgba(26,26,36,.88);
+
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,.06);
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+  transition: .35s;
+
+}
+
+.tool-card:hover {
+
+  transform: translateY(-8px);
+
+  border-color: rgba(167,139,250,.35);
+
+  box-shadow:
+    0 25px 60px rgba(0,0,0,.35);
+
+}
+
+/* ===================================================== */
+/* Tool Header */
+/* ===================================================== */
+
+.tool-top {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 24px;
+
+}
+
+.tool-top img {
+
+  width: 64px;
+  height: 64px;
+
+  object-fit: contain;
+
+  border-radius: 16px;
+
+  background: rgba(255,255,255,.04);
+
+  padding: 12px;
+
+}
+
+.tool-top .badge {
+
+  padding: 8px 14px;
+
+  border-radius: 30px;
+
+  background: rgba(167,139,250,.15) !important;
+
+  color: #C4B5FD;
+
+  border: 1px solid rgba(167,139,250,.25);
+
+  font-weight: 600;
+
+}
+
+/* ===================================================== */
+/* Tool Content */
+/* ===================================================== */
+
+.tool-card h3 {
+
+  color: #FFFFFF;
+
+  font-size: 1.45rem;
+
+  font-weight: 700;
+
+  margin-bottom: 14px;
+
+}
+
+.tool-card p {
+
+  color: #A1A1AA;
+
+  line-height: 1.8;
+
+  margin-bottom: 28px;
+
+}
+
+/* ===================================================== */
+/* Feature List */
+/* ===================================================== */
+
+.tool-features {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 14px;
+
+  margin-top: auto;
+
+}
+
+.feature {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 14px 16px;
+
+  background: rgba(255,255,255,.03);
+
+  border: 1px solid rgba(255,255,255,.05);
+
+  border-radius: 14px;
+
+  transition: .3s;
+
+}
+
+.feature:hover {
+
+  background: rgba(167,139,250,.08);
+
+  border-color: rgba(167,139,250,.25);
+
+}
+
+.feature svg {
+
+  color: #A78BFA;
+
+  flex-shrink: 0;
+
+}
+
+.feature span {
+
+  color: #E4E4E7;
+
+  font-size: .95rem;
+
+  line-height: 1.6;
+
+}
+
+/* ===================================================== */
+/* Empty State */
+/* ===================================================== */
+
+.empty-tools {
+
+  margin-top: 60px;
+
+  padding: 80px 40px;
+
+  text-align: center;
+
+  border-radius: 24px;
+
+  background: rgba(26,26,36,.88);
+
+  border: 1px solid rgba(255,255,255,.06);
+
+}
+
+.empty-tools svg {
+
+  color: #A78BFA;
+
+  margin-bottom: 20px;
+
+}
+
+.empty-tools h3 {
+
+  color: #FFFFFF;
+
+  font-size: 1.7rem;
+
+  margin-bottom: 16px;
+
+}
+
+.empty-tools p {
+
+  color: #A1A1AA;
+
+  max-width: 520px;
+
+  margin: auto;
+
+  line-height: 1.8;
+
+}
+
+/* ===================================================== */
+/* Responsive */
+/* ===================================================== */
+
+@media (max-width: 992px) {
+
+  .tools-heading h2 {
+
+    font-size: 2.4rem;
+
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .internship-tools {
+
+    padding: 80px 0;
+
+  }
+
+  .tools-heading {
+
+    margin-bottom: 50px;
+
+  }
+
+  .tools-heading h2 {
+
+    font-size: 2rem;
+
+  }
+
+  .tool-card {
+
+    padding: 24px;
+
+  }
+
+  .tool-top img {
+
+    width: 56px;
+    height: 56px;
+
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .tools-heading h2 {
+
+    font-size: 1.8rem;
+
+  }
+
+  .tool-top {
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 18px;
+
+  }
+
+  .tool-card h3 {
+
+    font-size: 1.25rem;
+
+  }
+
+  .feature {
+
+    padding: 12px 14px;
+
+  }
+
+  .feature span {
+
+    font-size: .9rem;
+
+  }
+
+}
