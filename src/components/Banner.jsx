@@ -98,7 +98,7 @@ export const Banner = () => {
                       className="resume-btn"
                       onClick={() =>
                         window.open(
-                          "https://drive.google.com/file/d/1x9pkFTIKcwt0kkA7Dt7q3CUtQLNK-zxa/view?usp=sharing",
+                          "https://drive.google.com/file/d/1zSYs8u8ZXyefPUUqRpUvAo-PehgbDCsL/view?usp=sharing",
                           "_blank",
                           "noopener,noreferrer",
                         )
