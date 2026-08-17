@@ -96,7 +96,13 @@ export const Banner = () => {
                   <div className="banner-btns">
                     <button
                       className="resume-btn"
-                      onClick={() => window.open("", "_blank")}
+                      onClick={() =>
+                        window.open(
+                          "https://drive.google.com/file/d/1x9pkFTIKcwt0kkA7Dt7q3CUtQLNK-zxa/view?usp=sharing",
+                          "_blank",
+                          "noopener,noreferrer",
+                        )
+                      }
                     >
                       Download Resume
                     </button>
